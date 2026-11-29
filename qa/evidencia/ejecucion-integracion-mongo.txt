@@ -1,0 +1,25 @@
+Evidencia de integracion (DB_TYPE=mongo) - alcance David Lopez Murillo (RF-03, RF-05, RNF-02)
+Fecha: 2026-11-28 16:38
+Commit del SUT auditado: 532d45d
+
+Como leer este reporte:
+  APROBADO  el caso verifico el comportamiento esperado y se cumplio.
+  FALLIDO   el caso esta declarado con it.failing: afirma el resultado esperado,
+            el SUT no lo cumple y la falla esperada es la evidencia del defecto.
+            Jest lo cuenta como "passed" porque la falla era la prediccion.
+  FALLIDO (no esperado)  el caso afirmaba lo correcto y fallo sin estar previsto.
+  BLOQUEADO el caso no se ejecuto por falta de ambiente. Jest lo omite.
+
+--- tests/integration/CP-EF-RNF02-06.redis.integration.test.js
+  [APROBADO] CP-EF-RNF02-06 (camino feliz): GET /api/restaurants crea la clave con TTL <= 300 s
+  [FALLIDO] CP-EF-RNF02-07 (negativo): tras POST exitoso la clave de cache debe desaparecer
+  [APROBADO] CP-AF-RF03-05 (integracion): el restaurante creado queda persistido en el motor activo
+  [APROBADO] CP-AF-RF03-10 (negativo): PUT parcial no debe borrar los campos no enviados
+  [FALLIDO] CP-EF-RNF02-13 (negativo): un resultado vacio transitorio no debe quedar cacheado 180 s
+  [APROBADO] CP-EF-RNF02-08 (contraste): el servicio de busqueda si invalida su clave tras POST /search/reindex
+
+RESUMEN POR ESTADO DE CASO
+  Aprobados : 4
+  Fallidos  : 2  (cada uno con su defecto registrado)
+  Bloqueados: 0
+  Total     : 6

@@ -1,0 +1,25 @@
+==============================================================================
+EP-01  GET /api/restaurants autenticado (RF-03, RNF-02)
+  corridas: ep01-corrida1.json, ep01-corrida2.json, ep01-corrida3.json
+    corrida 1: P95 =  146.26 ms | mediana =   70.88 ms | max =   253.81 ms | errores =  0.05 % | 93902 req (260.8 req/s)
+    corrida 2: P95 =  149.86 ms | mediana =   64.72 ms | max =   255.99 ms | errores =  0.05 % | 96308 req (267.4 req/s)
+    corrida 3: P95 =  157.43 ms | mediana =   66.83 ms | max =   280.88 ms | errores =  0.05 % | 92047 req (255.6 req/s)
+  MEDIANA DE LAS 3 CORRIDAS: P95 = 149.86 ms | mediana = 66.83 ms | max = 255.99 ms | errores = 0.05 %
+  CLASIFICACION CONTRA LOS UMBRALES DECLARADOS: TOTAL
+      ep01_latencia_restaurantes   P95 =  146.27 ms (avg   73.67 ms)
+==============================================================================
+EP-02  GET /search/products?q= (RNF-02)
+  corridas: ep02-corrida1.json, ep02-corrida2.json, ep02-corrida3.json
+    corrida 1: P95 =   23.28 ms | mediana =   10.64 ms | max =    58.74 ms | errores =  0.00 % | 610604 req (1696.1 req/s)
+    corrida 2: P95 =   23.74 ms | mediana =    9.67 ms | max =    64.47 ms | errores =  0.00 % | 612099 req (1700.3 req/s)
+    corrida 3: P95 =   23.19 ms | mediana =    9.36 ms | max =    86.77 ms | errores =  0.00 % | 609503 req (1693.0 req/s)
+  MEDIANA DE LAS 3 CORRIDAS: P95 = 23.28 ms | mediana = 9.67 ms | max = 64.47 ms | errores = 0.00 %
+  CLASIFICACION CONTRA LOS UMBRALES DECLARADOS: TOTAL
+      ep02_latencia_cacheada       P95 =   23.30 ms (avg   11.23 ms)
+      ep02_latencia_no_cacheada    P95 =   23.26 ms (avg   11.20 ms)
+  EFECTO DE LA CACHE (pregunta P3 del GQM): ruta cacheada P95 = 23.30 ms frente a no cacheada P95 = 23.26 ms (diferencia +0.04 ms)
+==============================================================================
+RESUMEN PARA LA FICHA M-02
+Escenario     P95 (ms)  Errores (%)      Clasif.          req/s
+EP-01          149.86         0.05        TOTAL          260.8
+EP-02           23.28         0.00        TOTAL         1696.1

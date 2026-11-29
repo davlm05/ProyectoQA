@@ -1,0 +1,404 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\playwright.config.js",
+    "rootDir": "C:/Users/lopez/OneDrive/Documentos/TEC/8_Semestre/QA/Proyecto/qa/tests/system",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lopez/OneDrive/Documentos/TEC/8_Semestre/QA/Proyecto/qa/evidencia/sistema-playwright-trazas",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/lopez/OneDrive/Documentos/TEC/8_Semestre/QA/Proyecto/qa/tests/system",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.js"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\evidencia\\sistema-playwright-trazas",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system",
+        "snapshotDir": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.js",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off",
+          "ignoreHTTPSErrors": true,
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidencia/sistema-playwright.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "evidencia/sistema-playwright-html",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "CP-AF-RF03-06.e2e.spec.js",
+      "file": "CP-AF-RF03-06.e2e.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RF-03 y RF-05 | Flujo punta a punta del catalogo",
+          "file": "CP-AF-RF03-06.e2e.spec.js",
+          "line": 40,
+          "column": 6,
+          "specs": [
+            {
+              "title": "CP-AF-RF03-06 (camino feliz): un admin crea, lee y elimina un restaurante",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 190,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js:69:43",
+                        "location": {
+                          "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js",
+                          "column": 43,
+                          "line": 69
+                        },
+                        "snippet": " \u001b[90m 67 |\u001b[39m         \u001b[90m// que ya borro.\u001b[39m\n \u001b[90m 68 |\u001b[39m         \u001b[36mconst\u001b[39m lecturaPosterior \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m api\u001b[33m.\u001b[39mget(\u001b[32m`/api/restaurants/${id}`\u001b[39m\u001b[33m,\u001b[39m { headers\u001b[33m:\u001b[39m cabeceras })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 69 |\u001b[39m         expect(lecturaPosterior\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m404\u001b[39m)\n \u001b[90m    |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 70 |\u001b[39m     })\n \u001b[90m 71 |\u001b[39m\n \u001b[90m 72 |\u001b[39m     test(\u001b[32m\"CP-AF-RF03-07 (negativo): un usuario con rol user no puede mutar el catalogo\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js",
+                            "column": 43,
+                            "line": 69
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  67 |         // que ya borro.\n  68 |         const lecturaPosterior = await api.get(`/api/restaurants/${id}`, { headers: cabeceras })\n> 69 |         expect(lecturaPosterior.status()).toBe(404)\n     |                                           ^\n  70 |     })\n  71 |\n  72 |     test(\"CP-AF-RF03-07 (negativo): un usuario con rol user no puede mutar el catalogo\", async () => {\n    at C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js:69:43"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T00:49:20.141Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\evidencia\\sistema-playwright-trazas\\CP-AF-RF03-06.e2e-RF-03-y--332b9-ee-y-elimina-un-restaurante-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\evidencia\\sistema-playwright-trazas\\CP-AF-RF03-06.e2e-RF-03-y--332b9-ee-y-elimina-un-restaurante-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js",
+                        "column": 43,
+                        "line": 69
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-6ee436b9a21178d2c4d0",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 42,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF03-07 (negativo): un usuario con rol user no puede mutar el catalogo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 148,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T00:49:20.859Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-51824a1815f898e95af5",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 72,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF03-08 (negativo): sin token, la superficie del catalogo responde 401",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T00:49:21.043Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-d68bc156c7bbca3440f2",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 92,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF05-06 (camino feliz): un admin crea un producto y aparece en el listado",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 150,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T00:49:21.088Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-e02fad64324aae5dc37b",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 101,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF05-07 (negativo): un identificador invalido responde 400 o 404, nunca 500",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 119,
+                      "error": {
+                        "message": "Error: restaurantes devolvio 500\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m500\u001b[39m\nReceived array: \u001b[31m[400, 404]\u001b[39m",
+                        "stack": "Error: restaurantes devolvio 500\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m500\u001b[39m\nReceived array: \u001b[31m[400, 404]\u001b[39m\n    at C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js:141:77",
+                        "location": {
+                          "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js",
+                          "column": 77,
+                          "line": 141
+                        },
+                        "snippet": " \u001b[90m 139 |\u001b[39m         \u001b[90m// identificador, por eso los dos recursos no se comportan igual.\u001b[39m\n \u001b[90m 140 |\u001b[39m         \u001b[36mconst\u001b[39m restaurante \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m api\u001b[33m.\u001b[39mget(\u001b[32m\"/api/restaurants/no-es-un-id\"\u001b[39m\u001b[33m,\u001b[39m { headers\u001b[33m:\u001b[39m cabeceras })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 141 |\u001b[39m         expect([\u001b[35m400\u001b[39m\u001b[33m,\u001b[39m \u001b[35m404\u001b[39m]\u001b[33m,\u001b[39m \u001b[32m`restaurantes devolvio ${restaurante.status()}`\u001b[39m)\u001b[33m.\u001b[39mtoContain(restaurante\u001b[33m.\u001b[39mstatus())\n \u001b[90m     |\u001b[39m                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 142 |\u001b[39m     })\n \u001b[90m 143 |\u001b[39m\n \u001b[90m 144 |\u001b[39m     test(\u001b[32m\"la pantalla /api/docs carga y expone la operacion de restaurantes\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js",
+                            "column": 77,
+                            "line": 141
+                          },
+                          "message": "Error: restaurantes devolvio 500\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m500\u001b[39m\nReceived array: \u001b[31m[400, 404]\u001b[39m\n\n  139 |         // identificador, por eso los dos recursos no se comportan igual.\n  140 |         const restaurante = await api.get(\"/api/restaurants/no-es-un-id\", { headers: cabeceras })\n> 141 |         expect([400, 404], `restaurantes devolvio ${restaurante.status()}`).toContain(restaurante.status())\n      |                                                                             ^\n  142 |     })\n  143 |\n  144 |     test(\"la pantalla /api/docs carga y expone la operacion de restaurantes\", async ({ page }) => {\n    at C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js:141:77"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T00:49:21.251Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\evidencia\\sistema-playwright-trazas\\CP-AF-RF03-06.e2e-RF-03-y--511c3-esponde-400-o-404-nunca-500-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\evidencia\\sistema-playwright-trazas\\CP-AF-RF03-06.e2e-RF-03-y--511c3-esponde-400-o-404-nunca-500-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\qa\\tests\\system\\CP-AF-RF03-06.e2e.spec.js",
+                        "column": 77,
+                        "line": 141
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-74c2e8a909bb94e55d0e",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 127,
+              "column": 5
+            },
+            {
+              "title": "la pantalla /api/docs carga y expone la operacion de restaurantes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 650,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T00:49:21.901Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-786755e28c539ea6c854",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 144,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T00:49:19.645Z",
+    "duration": 3090.76,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

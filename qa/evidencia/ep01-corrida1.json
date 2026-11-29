@@ -1,0 +1,172 @@
+{
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "status 200": {
+                "name": "status 200",
+                "path": "::status 200",
+                "id": "fad9fa412b86fcb03bee97c80dcd61f1",
+                "passes": 93803,
+                "fails": 0
+            },
+            "el cuerpo es una lista": {
+                "id": "110e000f2cef4019156a9b8e2abd8467",
+                "passes": 93803,
+                "fails": 0,
+                "name": "el cuerpo es una lista",
+                "path": "::el cuerpo es una lista"
+            }
+        },
+        "name": "",
+        "path": ""
+    },
+    "metrics": {
+        "ep01_respuestas_validas": {
+            "passes": 93803,
+            "fails": 0,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "http_req_failed": {
+            "passes": 49,
+            "fails": 93853,
+            "value": 0.0005218206214990096
+        },
+        "http_req_connecting": {
+            "avg": 0.002887888745713617,
+            "min": 0,
+            "med": 0,
+            "max": 5.44842,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_waiting": {
+            "max": 496.90011,
+            "p(90)": 127.2755915,
+            "p(95)": 137.15874535,
+            "avg": 67.5917364295227,
+            "min": 7.753603,
+            "med": 64.649833
+        },
+        "http_req_blocked": {
+            "p(90)": 0.008757,
+            "p(95)": 0.010069,
+            "avg": 0.010108404655917749,
+            "min": 0.001743,
+            "med": 0.005901,
+            "max": 5.540306
+        },
+        "iteration_duration": {
+            "min": 10.63265,
+            "med": 72.497579,
+            "max": 720.333961,
+            "p(90)": 137.70163960000002,
+            "p(95)": 148.0557169,
+            "avg": 75.47115812185068
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "vus": {
+            "value": 49,
+            "min": 1,
+            "max": 49
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 146.35813499999998,
+            "avg": 73.79275695824278,
+            "min": 9.578273,
+            "med": 70.88536,
+            "max": 497.074826,
+            "p(90)": 136.0607364
+        },
+        "http_req_receiving": {
+            "p(95)": 13.396605599999997,
+            "avg": 6.182787077442382,
+            "min": 0.027523,
+            "med": 5.237303,
+            "max": 64.700841,
+            "p(90)": 11.083475600000002
+        },
+        "data_received": {
+            "count": 4765500746,
+            "rate": 13233259.674656715
+        },
+        "http_reqs": {
+            "count": 93902,
+            "rate": 260.7552943964254
+        },
+        "checks": {
+            "passes": 187606,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_duration": {
+            "p(90)": 136.0453061,
+            "p(95)": 146.3548159,
+            "avg": 73.80284602178826,
+            "min": 9.578273,
+            "med": 70.9178795,
+            "max": 497.074826
+        },
+        "ep01_latencia_restaurantes": {
+            "max": 253.807076,
+            "p(90)": 135.998527,
+            "p(95)": 146.26795449999997,
+            "avg": 73.67132373406989,
+            "min": 9.578273,
+            "med": 70.85129
+        },
+        "iterations": {
+            "count": 93803,
+            "rate": 260.48038252931667
+        },
+        "http_req_duration{endpoint:restaurants}": {
+            "med": 70.8807595,
+            "max": 253.807076,
+            "p(90)": 135.988718,
+            "p(95)": 146.26273055,
+            "avg": 73.68148157272043,
+            "min": 9.578273,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "http_req_failed{endpoint:restaurants}": {
+            "passes": 49,
+            "fails": 93803,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0.0005220986233644461
+        },
+        "data_sent": {
+            "count": 115823818,
+            "rate": 321629.71779842814
+        },
+        "vus_max": {
+            "max": 50,
+            "value": 50,
+            "min": 50
+        },
+        "http_req_sending": {
+            "p(90)": 0.05339110000000008,
+            "p(95)": 0.06256,
+            "avg": 0.028322514823965434,
+            "min": 0.007214,
+            "med": 0.019928,
+            "max": 2.477831
+        }
+    },
+    "setup_data": {
+        "token": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJsZXhTNFNRUUFSN0xjQ2pCRnJTRnEzak5NZlZKbUd6dXBvRUN1aFgwdjE4In0.eyJleHAiOjE3OTU5MDU2NjIsImlhdCI6MTc5NTkwNTM2MiwianRpIjoib25ydHJvOjNjNDJiMDdjLTZmNmQtZWE1Mi0zZjBmLWY2ZTUxMDFiMzIyNCIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9yZWFsbXMvcmVzdGF1cmFudC1yZWFsbSIsImF1ZCI6InJlc3RhdXJhbnQtYXBpIiwic3ViIjoiODMyZjI3YjItOTY5Ni00ODJlLWE4ODMtMzk5ZDQyZmI5ZDk3IiwidHlwIjoiQmVhcmVyIiwiYXpwIjoicmVzdGF1cmFudC1hcGkiLCJzaWQiOiJEM2MycWJ4NHpOcHpMVllPSWdFWDVacW8iLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbIi8qIl0sInJlc291cmNlX2FjY2VzcyI6eyJyZXN0YXVyYW50LWFwaSI6eyJyb2xlcyI6WyJhZG1pbiJdfX0sInNjb3BlIjoiZW1haWwgcHJvZmlsZSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiJxYV9hZG1pbl9zaW50ZXRpY28iLCJlbWFpbCI6InFhX2FkbWluX3NpbnRldGljb0BxYS5sb2NhbCJ9.iexmUXaDZFSxaDb3kcilBt2s1l2M1lvx64Os5ElRf-88VJKyGkpSur9rnt8HjonzC3LFOgtx21nN-LGa-vF0zf_lvIjhPqTJ5l8DmBDIBQ48CSGlRn5ZXe6ywfFsXmqo8miKFxALbo6vMlwGBkNYMzQWbKF1b-v8YOR_Q-t45_ujEG4xFeKahyvHkOzNHhc5OQnETMo6TyCiuqcgmopzgm67GREwyUjJB89RwS2fcJ7vWakKJQ6fR1_m5gZjW_nHnSHxwD-_aRql_ksrFILxedb6TVQfErp7UBCXjUkYKw4NhzGMq1xI4D2Ka5R6dcfcSln2m2ihdnCEWY4d3JQDJQ"
+    }
+}

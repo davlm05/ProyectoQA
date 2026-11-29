@@ -1,0 +1,25 @@
+{
+  "name": "qa-david-lopez",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Artefactos de auditoria del alcance de David Lopez (RF-03, RF-05, RNF-02) sobre el SUT Restaurante E2",
+  "scripts": {
+    "test": "jest",
+    "test:unit": "jest tests/unit",
+    "test:integration": "jest tests/integration",
+    "perf:ep01": "k6 run perf/k6/ep01-restaurants.js",
+    "perf:ep02": "k6 run perf/k6/ep02-search.js"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testTimeout": 20000,
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "/tests/system/"
+    ]
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "jest": "^30.3.0"
+  }
+}

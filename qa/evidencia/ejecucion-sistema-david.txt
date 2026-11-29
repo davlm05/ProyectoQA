@@ -1,0 +1,19 @@
+Evidencia de ejecucion - nivel sistema (Playwright) - alcance David Lopez Murillo
+Fecha: 2026-11-28 18:49
+Commit del SUT auditado: 532d45d
+Herramienta: Playwright 1.65.1
+Ambiente: SUT en http://localhost con DB_TYPE=mongo, datos sinteticos cargados
+
+[FALLIDO] CP-AF-RF03-06 (camino feliz): un admin crea, lee y elimina un restaurante
+    motivo: Error: expect(received).toBe(expected) // Object.is equality Expected: 404 Received: 200
+[APROBADO] CP-AF-RF03-07 (negativo): un usuario con rol user no puede mutar el catalogo
+[APROBADO] CP-AF-RF03-08 (negativo): sin token, la superficie del catalogo responde 401
+[APROBADO] CP-AF-RF05-06 (camino feliz): un admin crea un producto y aparece en el listado
+[FALLIDO] CP-AF-RF05-07 (negativo): un identificador invalido responde 400 o 404, nunca 500
+    motivo: Error: restaurantes devolvio 500 expect(received).toContain(expected) // indexOf Expected value: 500 Received array: [400, 404]
+[APROBADO] la pantalla /api/docs carga y expone la operacion de restaurantes
+
+RESUMEN: 4 aprobados, 2 fallidos, 6 total
+
+Trazas y capturas de los fallos: evidencia/sistema-playwright-trazas/
+Reporte navegable: evidencia/sistema-playwright-html/index.html

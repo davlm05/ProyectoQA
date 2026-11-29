@@ -1,0 +1,60 @@
+Evidencia de ejecucion completa (unitarias + integracion, DB_TYPE=mongo) - alcance David Lopez Murillo (RF-03, RF-05, RNF-02)
+Fecha: 2026-11-28 17:19
+Commit del SUT auditado: 532d45d
+
+Como leer este reporte:
+  APROBADO  el caso verifico el comportamiento esperado y se cumplio.
+  FALLIDO   el caso esta declarado con it.failing: afirma el resultado esperado,
+            el SUT no lo cumple y la falla esperada es la evidencia del defecto.
+            Jest lo cuenta como "passed" porque la falla era la prediccion.
+  FALLIDO (no esperado)  el caso afirmaba lo correcto y fallo sin estar previsto.
+  BLOQUEADO el caso no se ejecuto por falta de ambiente. Jest lo omite.
+
+--- tests/integration/CP-EF-RNF02-06.redis.integration.test.js
+  [APROBADO] CP-EF-RNF02-06 (camino feliz): GET /api/restaurants crea la clave con TTL <= 300 s
+  [FALLIDO] CP-EF-RNF02-07 (negativo): tras POST exitoso la clave de cache debe desaparecer
+  [APROBADO] CP-AF-RF03-05 (integracion): el restaurante creado queda persistido en el motor activo
+  [APROBADO] CP-AF-RF03-10 (negativo): PUT parcial no debe borrar los campos no enviados
+  [FALLIDO (no esperado)] CP-EF-RNF02-13 (negativo): un resultado vacio transitorio no debe quedar cacheado 180 s
+  [APROBADO] CP-EF-RNF02-08 (contraste): el servicio de busqueda si invalida su clave tras POST /search/reindex
+
+--- tests/unit/CP-AF-RF03-02.actualizacion-motores.test.js
+  [FALLIDO] CP-AF-RF03-02: en PostgreSQL, una actualizacion parcial debe conservar los campos no enviados
+  [APROBADO] en MongoDB, la misma actualizacion parcial conserva los campos no enviados
+  [FALLIDO] CP-AF-RF03-04 (frontera): en MongoDB una cadena vacia debe vaciar el campo
+  [APROBADO] en PostgreSQL la misma cadena vacia si se aplica: la divergencia es observable por el cliente
+  [FALLIDO] CP-AF-RF03-09: el contrato de GET /restaurants debe ser el mismo en ambos motores
+
+--- tests/unit/CP-AF-RF03-03.cache-errores.test.js
+  [FALLIDO] CP-AF-RF03-03: un 404 de GET /restaurants/:id no debe almacenarse en Redis
+  [FALLIDO] CP-EF-RNF02-04: una respuesta servida desde cache debe conservar su status original
+  [FALLIDO] un 500 por identificador invalido tampoco debe cachearse
+  [APROBADO] tolerancia a fallos: si Redis falla, la peticion continua sin propagar el error
+
+--- tests/unit/CP-AF-RF05-02.productos-motores.test.js
+  [FALLIDO] CP-AF-RF05-02: en MongoDB, crear un producto en un menu inexistente debe fallar, no reportar exito
+  [APROBADO] en PostgreSQL el mismo caso falla, pero como error no controlado (500) y no como 400 o 404
+  [FALLIDO] CP-AF-RF05-03 (frontera): un precio negativo o no numerico debe rechazarse con 400
+  [FALLIDO] CP-AF-RF05-04: el contrato de GET /products debe ser el mismo en ambos motores
+
+--- tests/unit/CP-EF-RNF02-02.invalidacion.test.js
+  [APROBADO] usado como middleware de Express, invalida las claves del patron tras una respuesta exitosa
+  [APROBADO] no invalida cuando la mutacion falla (status >= 400)
+  [FALLIDO] CP-EF-RNF02-02: tal como las rutas del API lo invocan, la mutacion debe invalidar la cache del recurso
+  [APROBADO] causa raiz de D-EF-01: invalidateOnSuccess es una fabrica de middleware, no una accion
+  [APROBADO] la funcion correcta para invalidar de forma imperativa es invalidateCache, y si limpia
+  [APROBADO] DEFECTO D-EF-01: las tres rutas mutables del API usan la forma incorrecta (archivo y linea)
+  [FALLIDO] CP-EF-RNF02-03 (frontera): la clave de cache debe distinguir a quien consulta
+  [APROBADO] CP-EF-RNF02-01 (camino feliz): el TTL con el que se guarda es el declarado por la ruta
+  [APROBADO] solo se cachean peticiones GET: una mutacion no escribe en Redis
+
+--- tests/unit/CP-EF-RNF02-05.costo-por-peticion.test.js
+  [FALLIDO] CP-EF-RNF02-05: las llaves publicas del realm deben descargarse una vez y quedar en cache
+  [APROBADO] medicion del costo: cada peticion protegida dispara un viaje de red a Keycloak
+  [APROBADO] sin cabecera Authorization el rechazo es inmediato y no hay viaje a Keycloak (linea base de comparacion)
+
+RESUMEN POR ESTADO DE CASO
+  Aprobados : 17
+  Fallidos  : 14  (cada uno con su defecto registrado)
+  Bloqueados: 0
+  Total     : 31

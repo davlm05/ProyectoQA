@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="CP-AF-RF01-01 Registro válido crea el usuario con rol user" time="0.526219" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\01-rf01-registro.test.js"/>
+	<testcase name="CP-AF-RF01-02 Registro rechaza solicitudes con campos obligatorios faltantes" time="0.103412" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\01-rf01-registro.test.js"/>
+	<testcase name="CP-AF-RF01-03 Registro rechaza un username duplicado" time="0.448096" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\01-rf01-registro.test.js"/>
+	<testcase name="CP-AF-RF01-04 Rol inválido o ausente se resuelve a user" time="1.169190" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\01-rf01-registro.test.js"/>
+	<testcase name="CP-AF-RF01-05 Registro valida formato y longitud de los campos" time="0.450247" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\01-rf01-registro.test.js" failure="Debe responder 4xx controlado (no 2xx ni 500)&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'password de un espacio: 201 {&quot;message&quot;:&quot;User registered successfully&quot;,&quot;username&quot;:&quot;qa_v6_mx3qp4qmhpu&quot;,&quot;role&quot;:&quot;user&quot;}'&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Debe responder 4xx controlado (no 2xx ni 500)&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'password de un espacio: 201 {&quot;message&quot;:&quot;User registered successfully&quot;,&quot;username&quot;:&quot;qa_v6_mx3qp4qmhpu&quot;,&quot;role&quot;:&quot;user&quot;}'&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Debe responder 4xx controlado (no 2xx ni 500)
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   'password de un espacio: 201 {"message":"User registered successfully","username":"qa_v6_mx3qp4qmhpu","role":"user"}'
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Debe responder 4xx controlado (no 2xx ni 500)
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   'password de un espacio: 201 {"message":"User registered successfully","username":"qa_v6_mx3qp4qmhpu","role":"user"}'
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\01-rf01-registro.test.js:85:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'password de un espacio: 201 {"message":"User registered successfully","username":"qa_v6_mx3qp4qmhpu","role":"user"}' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-AF-RF01-06 Registro y login con contraseña con caracteres especiales" time="0.253995" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\01-rf01-registro.test.js" failure="El login con la contraseña especial falló: 401 {&quot;error&quot;:&quot;Invalid credentials&quot;}&#10;&#10;401 !== 200&#10;">
+		<failure type="testCodeFailure" message="El login con la contraseña especial falló: 401 {&quot;error&quot;:&quot;Invalid credentials&quot;}&#10;&#10;401 !== 200">
+[Error [ERR_TEST_FAILURE]: El login con la contraseña especial falló: 401 {"error":"Invalid credentials"}
+
+401 !== 200
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: El login con la contraseña especial falló: 401 {"error":"Invalid credentials"}
+  
+  401 !== 200
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\01-rf01-registro.test.js:94:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-AF-RF02-01 Login válido entrega los tokens" time="0.329892" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\02-rf02-login.test.js"/>
+	<testcase name="CP-AF-RF02-02 Login rechaza una contraseña incorrecta" time="0.031189" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\02-rf02-login.test.js"/>
+	<testcase name="CP-AF-RF02-03 Login rechaza un usuario inexistente sin revelar su existencia" time="0.073685" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\02-rf02-login.test.js"/>
+	<testcase name="CP-AF-RF02-04 Login rechaza solicitudes sin credenciales" time="0.018646" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\02-rf02-login.test.js"/>
+	<testcase name="CP-AF-RF02-05 Login ignora mayúsculas del username y respeta las de la contraseña" time="0.105933" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\02-rf02-login.test.js"/>
+	<testcase name="CP-AF-RF02-06 Login rechaza tipos de dato inválidos" time="0.113541" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\02-rf02-login.test.js"/>
+	<testcase name="CP-SEG-RNF01-01 El registro no permite asignarse el rol admin" time="0.305224" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\03-rnf01-jwt-roles.test.js" failure="ESCALADA DE PRIVILEGIOS: el usuario se registró con el rol admin sin autorización">
+		<failure type="testCodeFailure" message="ESCALADA DE PRIVILEGIOS: el usuario se registró con el rol admin sin autorización">
+[Error [ERR_TEST_FAILURE]: ESCALADA DE PRIVILEGIOS: el usuario se registró con el rol admin sin autorización] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: ESCALADA DE PRIVILEGIOS: el usuario se registró con el rol admin sin autorización
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\03-rnf01-jwt-roles.test.js:15:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-RNF01-02 Los endpoints protegidos rechazan solicitudes sin credenciales válidas" time="0.053533" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\03-rnf01-jwt-roles.test.js"/>
+	<testcase name="CP-SEG-RNF01-03 Un token manipulado es rechazado" time="0.285008" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\03-rnf01-jwt-roles.test.js"/>
+	<testcase name="CP-SEG-RNF01-04 Cada rol accede a lo que le corresponde" time="0.471554" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\03-rnf01-jwt-roles.test.js"/>
+	<testcase name="CP-SEG-RNF01-06 Un token expirado es rechazado (espera 301 s; requiere RUN_SLOW=1)" time="301.367906" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\03-rnf01-jwt-roles.test.js"/>
+	<testcase name="CP-SEG-RNF01-07 El servicio de búsqueda y la reindexación exigen autenticación" time="0.600034" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\03-rnf01-jwt-roles.test.js" failure="POST /search/reindex sin token respondió 200: la reindexación es pública">
+		<failure type="testCodeFailure" message="POST /search/reindex sin token respondió 200: la reindexación es pública">
+[Error [ERR_TEST_FAILURE]: POST /search/reindex sin token respondió 200: la reindexación es pública] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: POST /search/reindex sin token respondió 200: la reindexación es pública
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\03-rnf01-jwt-roles.test.js:97:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<!-- Búsqueda sin token: 200 (no hay criterio fijado en el enunciado; registrar en la matriz) -->
+	<testcase name="CP-SEG-VS03-01 Un usuario no puede leer el pedido de otro" time="0.734653" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\04-vs03-acceso-horizontal.test.js" failure="B pudo leer el pedido de A: 200 {&quot;_id&quot;:&quot;6b0de2286f7fc20b495ff6e5&quot;,&quot;user_id&quot;:&quot;6b0de2286f7fc20b495ff6e4&quot;,&quot;restaurant_id&quot;:&quot;6b0de0f94265865e6aa90b83&quot;,&quot;reser">
+		<failure type="testCodeFailure" message="B pudo leer el pedido de A: 200 {&quot;_id&quot;:&quot;6b0de2286f7fc20b495ff6e5&quot;,&quot;user_id&quot;:&quot;6b0de2286f7fc20b495ff6e4&quot;,&quot;restaurant_id&quot;:&quot;6b0de0f94265865e6aa90b83&quot;,&quot;reser">
+[Error [ERR_TEST_FAILURE]: B pudo leer el pedido de A: 200 {"_id":"6b0de2286f7fc20b495ff6e5","user_id":"6b0de2286f7fc20b495ff6e4","restaurant_id":"6b0de0f94265865e6aa90b83","reser] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: B pudo leer el pedido de A: 200 {"_id":"6b0de2286f7fc20b495ff6e5","user_id":"6b0de2286f7fc20b495ff6e4","restaurant_id":"6b0de0f94265865e6aa90b83","reser
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\04-vs03-acceso-horizontal.test.js:31:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS03-02 Un usuario no puede modificar ni eliminar el pedido de otro" time="0.054879" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\04-vs03-acceso-horizontal.test.js" failure="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'PUT ajeno: 200',&#10;[32m+[39m   'DELETE ajeno: 200',&#10;[32m+[39m   'El pedido de A ya no existe o cambió (GET propio: 404)'&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'PUT ajeno: 200',&#10;[32m+[39m   'DELETE ajeno: 200',&#10;[32m+[39m   'El pedido de A ya no existe o cambió (GET propio: 404)'&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Expected values to be strictly deep-equal:
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   'PUT ajeno: 200',
+[32m+[39m   'DELETE ajeno: 200',
+[32m+[39m   'El pedido de A ya no existe o cambió (GET propio: 404)'
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   'PUT ajeno: 200',
+  [32m+[39m   'DELETE ajeno: 200',
+  [32m+[39m   'El pedido de A ya no existe o cambió (GET propio: 404)'
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\04-vs03-acceso-horizontal.test.js:44:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'PUT ajeno: 200', 'DELETE ajeno: 200', 'El pedido de A ya no existe o cambió (GET propio: 404)' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS03-03 Un usuario no puede modificar ni cancelar la reservación de otro" time="0.049933" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\04-vs03-acceso-horizontal.test.js"/>
+	<testcase name="CP-SEG-VS03-04 Los listados solo muestran recursos propios" time="0.028892" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\04-vs03-acceso-horizontal.test.js" failure="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'El listado de reservaciones de B contiene la de A'&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'El listado de reservaciones de B contiene la de A'&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Expected values to be strictly deep-equal:
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   'El listado de reservaciones de B contiene la de A'
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   'El listado de reservaciones de B contiene la de A'
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\04-vs03-acceso-horizontal.test.js:67:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'El listado de reservaciones de B contiene la de A' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS03-05 Un usuario no puede editar el perfil de otro" time="0.055565" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\04-vs03-acceso-horizontal.test.js" failure="B pudo editar el perfil de A: 200 {&quot;message&quot;:&quot;User updated&quot;}">
+		<failure type="testCodeFailure" message="B pudo editar el perfil de A: 200 {&quot;message&quot;:&quot;User updated&quot;}">
+[Error [ERR_TEST_FAILURE]: B pudo editar el perfil de A: 200 {"message":"User updated"}] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: B pudo editar el perfil de A: 200 {"message":"User updated"}
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\04-vs03-acceso-horizontal.test.js:72:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS04-01 Inyección SQL en parámetros de ruta y campos de texto (usar con DB_TYPE=postgres)" time="0.407159" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\05-vs04-inyeccion.test.js" failure="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   `GET /restaurants/1' OR '1'='1: 500 {&quot;error&quot;:&quot;Internal server error&quot;}`,&#10;[32m+[39m   'GET /restaurants/1; DROP TABLE restaurants;--: 500 {&quot;error&quot;:&quot;Internal server error&quot;}',&#10;[32m+[39m   `GET /restaurants/' UNION SELECT NULL--: 500 {&quot;error&quot;:&quot;Internal server error&quot;}`&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   `GET /restaurants/1' OR '1'='1: 500 {&quot;error&quot;:&quot;Internal server error&quot;}`,&#10;[32m+[39m   'GET /restaurants/1; DROP TABLE restaurants;--: 500 {&quot;error&quot;:&quot;Internal server error&quot;}',&#10;[32m+[39m   `GET /restaurants/' UNION SELECT NULL--: 500 {&quot;error&quot;:&quot;Internal server error&quot;}`&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Expected values to be strictly deep-equal:
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   `GET /restaurants/1' OR '1'='1: 500 {"error":"Internal server error"}`,
+[32m+[39m   'GET /restaurants/1; DROP TABLE restaurants;--: 500 {"error":"Internal server error"}',
+[32m+[39m   `GET /restaurants/' UNION SELECT NULL--: 500 {"error":"Internal server error"}`
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   `GET /restaurants/1' OR '1'='1: 500 {"error":"Internal server error"}`,
+  [32m+[39m   'GET /restaurants/1; DROP TABLE restaurants;--: 500 {"error":"Internal server error"}',
+  [32m+[39m   `GET /restaurants/' UNION SELECT NULL--: 500 {"error":"Internal server error"}`
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\05-vs04-inyeccion.test.js:24:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ `GET /restaurants/1' OR '1'='1: 500 {"error":"Internal server error"}`, 'GET /restaurants/1; DROP TABLE restaurants;--: 500 {"error":"Internal server error"}', `GET /restaurants/' UNION SELECT NULL--: 500 {"error":"Internal server error"}` ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS04-02 Inyección NoSQL en cuerpos y consultas (usar con DB_TYPE=mongo)" time="0.349557" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\05-vs04-inyeccion.test.js"/>
+	<testcase name="CP-SEG-VS04-03 Inyección de parámetros hacia Keycloak en el login" time="0.254958" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\05-vs04-inyeccion.test.js"/>
+	<testcase name="CP-SEG-VS04-04 Búsqueda con caracteres especiales de consulta" time="0.062776" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\05-vs04-inyeccion.test.js"/>
+	<testcase name="CP-SEG-VS05-01 El contenido con scripts se devuelve como datos y no se ejecuta" time="0.121691" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\06-vs05-errores-cabeceras.test.js"/>
+	<testcase name="CP-SEG-VS05-02 Cabeceras de seguridad y política CORS" time="0.268304" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\06-vs05-errores-cabeceras.test.js" failure="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'Falta X-Content-Type-Options: nosniff',&#10;[32m+[39m   'Expone X-Powered-By: Express',&#10;[32m+[39m   'CORS devuelve Access-Control-Allow-Origin: * en un endpoint autenticado'&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'Falta X-Content-Type-Options: nosniff',&#10;[32m+[39m   'Expone X-Powered-By: Express',&#10;[32m+[39m   'CORS devuelve Access-Control-Allow-Origin: * en un endpoint autenticado'&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Expected values to be strictly deep-equal:
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   'Falta X-Content-Type-Options: nosniff',
+[32m+[39m   'Expone X-Powered-By: Express',
+[32m+[39m   'CORS devuelve Access-Control-Allow-Origin: * en un endpoint autenticado'
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   'Falta X-Content-Type-Options: nosniff',
+  [32m+[39m   'Expone X-Powered-By: Express',
+  [32m+[39m   'CORS devuelve Access-Control-Allow-Origin: * en un endpoint autenticado'
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\06-vs05-errores-cabeceras.test.js:27:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'Falta X-Content-Type-Options: nosniff', 'Expone X-Powered-By: Express', 'CORS devuelve Access-Control-Allow-Origin: * en un endpoint autenticado' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS05-03 Los errores no filtran información interna" time="0.279933" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\06-vs05-errores-cabeceras.test.js" failure="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'JSON malformado: 500',&#10;[32m+[39m   'id inválido: 500'&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'JSON malformado: 500',&#10;[32m+[39m   'id inválido: 500'&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Expected values to be strictly deep-equal:
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   'JSON malformado: 500',
+[32m+[39m   'id inválido: 500'
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   'JSON malformado: 500',
+  [32m+[39m   'id inválido: 500'
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\06-vs05-errores-cabeceras.test.js:45:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'JSON malformado: 500', 'id inválido: 500' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS05-04 Escaneo pasivo con OWASP ZAP (manual)" time="0.000271" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\06-vs05-errores-cabeceras.test.js">
+		<skipped type="skipped" message="Manual: ejecutar ZAP en modo pasivo y exportar el reporte HTML (ver README)"/>
+	</testcase>
+	<testcase name="CP-SEG-VS06-01 Se rechazan contraseñas débiles" time="0.656304" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\07-vs06-credenciales.test.js" failure="Se aceptaron contraseñas triviales (supuesto: debe existir una política mínima)&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'password &quot;1&quot;: 201',&#10;[32m+[39m   'password &quot;password&quot;: 201',&#10;[32m+[39m   'password &quot;aaaaaaaa&quot;: 201'&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Se aceptaron contraseñas triviales (supuesto: debe existir una política mínima)&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'password &quot;1&quot;: 201',&#10;[32m+[39m   'password &quot;password&quot;: 201',&#10;[32m+[39m   'password &quot;aaaaaaaa&quot;: 201'&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Se aceptaron contraseñas triviales (supuesto: debe existir una política mínima)
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   'password "1": 201',
+[32m+[39m   'password "password": 201',
+[32m+[39m   'password "aaaaaaaa": 201'
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Se aceptaron contraseñas triviales (supuesto: debe existir una política mínima)
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   'password "1": 201',
+  [32m+[39m   'password "password": 201',
+  [32m+[39m   'password "aaaaaaaa": 201'
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\07-vs06-credenciales.test.js:16:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'password "1": 201', 'password "password": 201', 'password "aaaaaaaa": 201' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS06-02 Protección ante intentos repetidos de login (requiere RUN_BRUTE=1)" time="0.921739" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\07-vs06-credenciales.test.js" failure="20 intentos fallidos y el siguiente login correcto funciona: no hay limitación ni bloqueo">
+		<failure type="testCodeFailure" message="20 intentos fallidos y el siguiente login correcto funciona: no hay limitación ni bloqueo">
+[Error [ERR_TEST_FAILURE]: 20 intentos fallidos y el siguiente login correcto funciona: no hay limitación ni bloqueo] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: 20 intentos fallidos y el siguiente login correcto funciona: no hay limitación ni bloqueo
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\07-vs06-credenciales.test.js:27:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS06-03 Los datos sensibles no aparecen en respuestas ni registros" time="0.414027" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\07-vs06-credenciales.test.js" failure="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'Los logs imprimen los roles del usuario (&quot;USER ROLES&quot;)'&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'Los logs imprimen los roles del usuario (&quot;USER ROLES&quot;)'&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Expected values to be strictly deep-equal:
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   'Los logs imprimen los roles del usuario ("USER ROLES")'
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   'Los logs imprimen los roles del usuario ("USER ROLES")'
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\07-vs06-credenciales.test.js:50:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'Los logs imprimen los roles del usuario ("USER ROLES")' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-VS06-04 Sin secretos por defecto en el código y la configuración (revisión estática)" time="0.009938" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\07-vs06-credenciales.test.js" failure="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'app.js usa &quot;dev-secret&quot; como secreto de sesión por defecto',&#10;[32m+[39m   '.env contiene credenciales triviales'&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Expected values to be strictly deep-equal:&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'app.js usa &quot;dev-secret&quot; como secreto de sesión por defecto',&#10;[32m+[39m   '.env contiene credenciales triviales'&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Expected values to be strictly deep-equal:
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   'app.js usa "dev-secret" como secreto de sesión por defecto',
+[32m+[39m   '.env contiene credenciales triviales'
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   'app.js usa "dev-secret" como secreto de sesión por defecto',
+  [32m+[39m   '.env contiene credenciales triviales'
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\07-vs06-credenciales.test.js:63:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'app.js usa "dev-secret" como secreto de sesión por defecto', '.env contiene credenciales triviales' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="CP-SEG-RNF01-05 Matriz completa de controles de acceso" time="1.715561" classname="test" file="C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\08-controles-acceso.test.js" failure="Controles de acceso que no coinciden con lo esperado&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'PUT /api/users/:id (id de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'GET /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'PUT /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'DELETE /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'GET /api/reservations/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'POST http://localhost/search/reindex [sin]: esperado 401/403, obtenido 200',&#10;[32m+[39m   'POST http://localhost/search/reindex [user]: esperado 403, obtenido 200'&#10;[32m+[39m ]&#10;[31m-[39m []&#10;">
+		<failure type="testCodeFailure" message="Controles de acceso que no coinciden con lo esperado&#10;[32m+ actual[39m [31m- expected[39m&#10;&#10;[32m+[39m [&#10;[32m+[39m   'PUT /api/users/:id (id de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'GET /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'PUT /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'DELETE /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'GET /api/reservations/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',&#10;[32m+[39m   'POST http://localhost/search/reindex [sin]: esperado 401/403, obtenido 200',&#10;[32m+[39m   'POST http://localhost/search/reindex [user]: esperado 403, obtenido 200'&#10;[32m+[39m ]&#10;[31m-[39m []">
+[Error [ERR_TEST_FAILURE]: Controles de acceso que no coinciden con lo esperado
+[32m+ actual[39m [31m- expected[39m
+
+[32m+[39m [
+[32m+[39m   'PUT /api/users/:id (id de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+[32m+[39m   'GET /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+[32m+[39m   'PUT /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+[32m+[39m   'DELETE /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+[32m+[39m   'GET /api/reservations/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+[32m+[39m   'POST http://localhost/search/reindex [sin]: esperado 401/403, obtenido 200',
+[32m+[39m   'POST http://localhost/search/reindex [user]: esperado 403, obtenido 200'
+[32m+[39m ]
+[31m-[39m []
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Controles de acceso que no coinciden con lo esperado
+  [32m+ actual[39m [31m- expected[39m
+  
+  [32m+[39m [
+  [32m+[39m   'PUT /api/users/:id (id de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+  [32m+[39m   'GET /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+  [32m+[39m   'PUT /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+  [32m+[39m   'DELETE /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+  [32m+[39m   'GET /api/reservations/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200',
+  [32m+[39m   'POST http://localhost/search/reindex [sin]: esperado 401/403, obtenido 200',
+  [32m+[39m   'POST http://localhost/search/reindex [user]: esperado 403, obtenido 200'
+  [32m+[39m ]
+  [31m-[39m []
+  
+      at TestContext.&lt;anonymous> (C:\Users\jsero\Downloads\auditoria\pruebas-auditoria\tests\08-controles-acceso.test.js:80:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'PUT /api/users/:id (id de OTRO usuario) [user]: esperado 403/404, obtenido 200', 'GET /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200', 'PUT /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200', 'DELETE /api/orders/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200', 'GET /api/reservations/:id (de OTRO usuario) [user]: esperado 403/404, obtenido 200', 'POST http://localhost/search/reindex [sin]: esperado 401/403, obtenido 200', 'POST http://localhost/search/reindex [user]: esperado 403, obtenido 200' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+}
+		</failure>
+	</testcase>
+	<!-- tests 36 -->
+	<!-- suites 0 -->
+	<!-- pass 19 -->
+	<!-- fail 16 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 1 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 313905.2002 -->
+</testsuites>

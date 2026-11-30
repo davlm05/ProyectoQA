@@ -1,0 +1,32 @@
+endpoint,metodo,sin_token,user,admin
+"/api/restaurants",GET,401,200,200
+"/api/restaurants/:id",GET,401,200,200
+"/api/restaurants",POST,401,403,201
+"/api/restaurants/:id",PUT,401,403,404
+"/api/restaurants/:id",DELETE,401,403,404
+"/api/menus",GET,401,200,200
+"/api/menus/:id",GET,401,200,200
+"/api/menus",POST,401,403,400
+"/api/menus/:id",PUT,401,403,404
+"/api/menus/:id",DELETE,401,403,404
+"/api/products",GET,401,200,200
+"/api/products/:id",GET,401,200,200
+"/api/products",POST,401,403,400
+"/api/products/:id",PUT,401,403,404
+"/api/products/:id",DELETE,401,403,404
+"/api/users",GET,401,403,200
+"/api/users/me",GET,401,200,200
+"/api/users/:id (id de OTRO usuario)",PUT,401,200,
+"/api/users/:id",DELETE,401,403,404
+"/api/orders",GET,401,200,200
+"/api/orders/:id (de OTRO usuario)",GET,401,200,
+"/api/orders",POST,401,201,201
+"/api/orders/:id (de OTRO usuario)",PUT,401,200,
+"/api/orders/:id (de OTRO usuario)",DELETE,401,200,
+"/api/reservations",GET,401,200,200
+"/api/reservations/:id (de OTRO usuario)",GET,401,200,
+"/api/reservations",POST,401,201,201
+"/api/reservations/:id (de OTRO usuario)",PUT,401,403,
+"/api/reservations/:id (de OTRO usuario)",DELETE,401,403,
+"http://localhost/search/reindex",POST,200,200,200
+"http://localhost/search/products?q=pizza",GET,200,200,200

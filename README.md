@@ -24,7 +24,7 @@ Alicia Salazar Hernández
 
 | Ruta | Qué es |
 | --- | --- |
-| `informe/Informe_Final.md` | Informe de auditoría del equipo, con las 18 secciones que exige el enunciado. |
+| `informe/Informe_Final.pdf` | Informe de auditoría del equipo, con las 18 secciones que exige el enunciado. |
 | `informe/Informe Final.xlsx` | Anexo J: casos de prueba, registro de defectos y matriz de trazabilidad. |
 | `pruebas/` | Suite de auditoría completa, organizada por nivel y tipo de prueba: unitarias, integración, sistema, seguridad, rendimiento, análisis estático y herramientas de apoyo. |
 | `evidencia/` | Salidas en bruto de todas las corridas, organizadas por nivel y tipo, con su correspondencia a los anexos del informe. |

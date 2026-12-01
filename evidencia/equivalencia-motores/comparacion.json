@@ -1,0 +1,197 @@
+{
+ "fecha": "2026-11-29T23:26:03.291Z",
+ "operaciones": 20,
+ "equivalentesPorEstado": 16,
+ "porcentajePorEstado": 80,
+ "equivalentesEstrictas": 6,
+ "porcentajeEstricto": 30,
+ "umbral": {
+  "total": 100,
+  "parcialDesde": 90,
+  "rechazoBajo": 90
+ },
+ "clasificacionPorEstado": "Rechazo",
+ "clasificacionEstricta": "Rechazo",
+ "filas": [
+  {
+   "id": "OP-01",
+   "descripcion": "GET /api/restaurants",
+   "statusMongo": 200,
+   "statusPostgres": 200,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: _id, menus, updated_at | solo en postgres: created_by, id"
+  },
+  {
+   "id": "OP-02",
+   "descripcion": "GET /api/menus",
+   "statusMongo": 200,
+   "statusPostgres": 200,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: _id, products, restaurant_name | solo en postgres: id | tipos distintos: restaurant_id: string vs number"
+  },
+  {
+   "id": "OP-03",
+   "descripcion": "GET /api/products",
+   "statusMongo": 200,
+   "statusPostgres": 200,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: created_at, product_id, restaurant_name | solo en postgres: id | tipos distintos: menu_id: string vs number; price: number vs string; restaurant_id: string vs number"
+  },
+  {
+   "id": "OP-04",
+   "descripcion": "POST /api/reservations (usuario)",
+   "statusMongo": 201,
+   "statusPostgres": 201,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: _id | solo en postgres: id | tipos distintos: restaurant_id: string vs number; user_id: string vs number"
+  },
+  {
+   "id": "OP-05",
+   "descripcion": "GET /api/reservations/:id",
+   "statusMongo": 200,
+   "statusPostgres": 200,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: _id | solo en postgres: guest, id | tipos distintos: restaurant_id: string vs number; user_id: string vs number"
+  },
+  {
+   "id": "OP-06",
+   "descripcion": "PUT /api/reservations/:id (propietario)",
+   "statusMongo": 403,
+   "statusPostgres": 200,
+   "estadoEquivalente": false,
+   "contratoEquivalente": false,
+   "diferencia": "estado 403 vs 200"
+  },
+  {
+   "id": "OP-07",
+   "descripcion": "PUT /api/reservations/:id (otra persona)",
+   "statusMongo": 403,
+   "statusPostgres": 403,
+   "estadoEquivalente": true,
+   "contratoEquivalente": true,
+   "diferencia": ""
+  },
+  {
+   "id": "OP-08",
+   "descripcion": "DELETE /api/reservations/:id (propietario)",
+   "statusMongo": 403,
+   "statusPostgres": 200,
+   "estadoEquivalente": false,
+   "contratoEquivalente": false,
+   "diferencia": "estado 403 vs 200"
+  },
+  {
+   "id": "OP-09",
+   "descripcion": "PUT /api/reservations/:id inexistente",
+   "statusMongo": 404,
+   "statusPostgres": 404,
+   "estadoEquivalente": true,
+   "contratoEquivalente": true,
+   "diferencia": ""
+  },
+  {
+   "id": "OP-10",
+   "descripcion": "DELETE /api/reservations/:id con formato invalido",
+   "statusMongo": 500,
+   "statusPostgres": 500,
+   "estadoEquivalente": true,
+   "contratoEquivalente": true,
+   "diferencia": ""
+  },
+  {
+   "id": "OP-11",
+   "descripcion": "PUT /api/reservations/:id sin token",
+   "statusMongo": 401,
+   "statusPostgres": 401,
+   "estadoEquivalente": true,
+   "contratoEquivalente": true,
+   "diferencia": ""
+  },
+  {
+   "id": "OP-12",
+   "descripcion": "POST /api/orders (cuerpo completo)",
+   "statusMongo": 201,
+   "statusPostgres": 201,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: _id, items | solo en postgres: id | tipos distintos: restaurant_id: string vs number; total: number vs string; user_id: string vs number"
+  },
+  {
+   "id": "OP-13",
+   "descripcion": "GET /api/orders/:id",
+   "statusMongo": 200,
+   "statusPostgres": 200,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: _id | solo en postgres: id | tipos distintos: restaurant_id: string vs number; total: number vs string; user_id: string vs number"
+  },
+  {
+   "id": "OP-14",
+   "descripcion": "POST /api/orders con items vacio",
+   "statusMongo": 400,
+   "statusPostgres": 400,
+   "estadoEquivalente": true,
+   "contratoEquivalente": true,
+   "diferencia": ""
+  },
+  {
+   "id": "OP-15",
+   "descripcion": "POST /api/orders sin menuId en el item",
+   "statusMongo": 500,
+   "statusPostgres": 201,
+   "estadoEquivalente": false,
+   "contratoEquivalente": false,
+   "diferencia": "estado 500 vs 201"
+  },
+  {
+   "id": "OP-16",
+   "descripcion": "POST /api/orders con producto inexistente",
+   "statusMongo": 500,
+   "statusPostgres": 500,
+   "estadoEquivalente": true,
+   "contratoEquivalente": true,
+   "diferencia": ""
+  },
+  {
+   "id": "OP-17",
+   "descripcion": "POST /api/orders con producto de otro restaurante",
+   "statusMongo": 500,
+   "statusPostgres": 201,
+   "estadoEquivalente": false,
+   "contratoEquivalente": false,
+   "diferencia": "estado 500 vs 201"
+  },
+  {
+   "id": "OP-18",
+   "descripcion": "PUT /api/orders/:id (admin cambia estado)",
+   "statusMongo": 200,
+   "statusPostgres": 200,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: _id, items | solo en postgres: id | tipos distintos: restaurant_id: string vs number; total: number vs string; user_id: string vs number"
+  },
+  {
+   "id": "OP-19",
+   "descripcion": "GET /api/orders",
+   "statusMongo": 200,
+   "statusPostgres": 200,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: _id | solo en postgres: id | tipos distintos: restaurant_id: string vs number; total: number vs string; user_id: string vs number"
+  },
+  {
+   "id": "OP-20",
+   "descripcion": "GET /api/reservations",
+   "statusMongo": 200,
+   "statusPostgres": 200,
+   "estadoEquivalente": true,
+   "contratoEquivalente": false,
+   "diferencia": "solo en mongo: _id | solo en postgres: guest, id | tipos distintos: restaurant_id: string vs number; user_id: string vs number"
+  }
+ ]
+}

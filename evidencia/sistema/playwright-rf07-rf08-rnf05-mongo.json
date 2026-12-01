@@ -1,0 +1,375 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\playwright.config.js",
+    "rootDir": "C:/Users/lopez/OneDrive/Documentos/TEC/8_Semestre/QA/Proyecto/naomi/tests/system",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lopez/OneDrive/Documentos/TEC/8_Semestre/QA/Proyecto/naomi/evidencia/sistema-playwright-trazas",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/lopez/OneDrive/Documentos/TEC/8_Semestre/QA/Proyecto/naomi/tests/system",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.js"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\evidencia\\sistema-playwright-trazas",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system",
+        "snapshotDir": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.js",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off",
+          "ignoreHTTPSErrors": true,
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidencia/sistema-playwright.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "evidencia/sistema-playwright-html",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "CP-AF-RF07-RF08.e2e.spec.js",
+      "file": "CP-AF-RF07-RF08.e2e.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RF-07 y RF-08 | Flujos de punta a punta",
+          "file": "CP-AF-RF07-RF08.e2e.spec.js",
+          "line": 51,
+          "column": 6,
+          "specs": [
+            {
+              "title": "CP-AF-RF07-01 (camino feliz): reservar, consultar, modificar y cancelar como propietario",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 96,
+                      "error": {
+                        "message": "Error: el propietario debe poder modificar su reservacion\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m403\u001b[39m",
+                        "stack": "Error: el propietario debe poder modificar su reservacion\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n    at C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js:70:93",
+                        "location": {
+                          "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js",
+                          "column": 93,
+                          "line": 70
+                        },
+                        "snippet": " \u001b[90m 68 |\u001b[39m             data\u001b[33m:\u001b[39m { partySize\u001b[33m:\u001b[39m \u001b[35m5\u001b[39m\u001b[33m,\u001b[39m reservationDate\u001b[33m:\u001b[39m \u001b[33mFECHA\u001b[39m\u001b[33m,\u001b[39m notes\u001b[33m:\u001b[39m \u001b[32m\"reserva sintetica e2e\"\u001b[39m }\n \u001b[90m 69 |\u001b[39m         })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 70 |\u001b[39m         expect(modificacion\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m\"el propietario debe poder modificar su reservacion\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 71 |\u001b[39m\n \u001b[90m 72 |\u001b[39m         \u001b[36mconst\u001b[39m cancelacion \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m request\u001b[33m.\u001b[39mdelete(\u001b[32m`${BASE}/api/reservations/${id}`\u001b[39m\u001b[33m,\u001b[39m { headers\u001b[33m:\u001b[39m cabeceras })\n \u001b[90m 73 |\u001b[39m         expect(cancelacion\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m\"el propietario debe poder cancelar su reservacion\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js",
+                            "column": 93,
+                            "line": 70
+                          },
+                          "message": "Error: el propietario debe poder modificar su reservacion\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n\n  68 |             data: { partySize: 5, reservationDate: FECHA, notes: \"reserva sintetica e2e\" }\n  69 |         })\n> 70 |         expect(modificacion.status(), \"el propietario debe poder modificar su reservacion\").toBe(200)\n     |                                                                                             ^\n  71 |\n  72 |         const cancelacion = await request.delete(`${BASE}/api/reservations/${id}`, { headers: cabeceras })\n  73 |         expect(cancelacion.status(), \"el propietario debe poder cancelar su reservacion\").toBe(200)\n    at C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js:70:93"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T23:21:40.342Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\evidencia\\sistema-playwright-trazas\\CP-AF-RF07-RF08.e2e-RF-07--73462-y-cancelar-como-propietario-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\evidencia\\sistema-playwright-trazas\\CP-AF-RF07-RF08.e2e-RF-07--73462-y-cancelar-como-propietario-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js",
+                        "column": 93,
+                        "line": 70
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-2e5bd0f2a2f335f03edf",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 53,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF07-17 (negativo): sin token, modificar o cancelar una reservacion responde 401",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 45,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T23:21:41.168Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-0e953d624cd311554fe4",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 76,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF08-14 (camino feliz): crear un pedido, consultarlo y cambiar su estado",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 109,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T23:21:41.471Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-94be599bbdd6726f871d",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 90,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF08-15 (negativo): un pedido sin items se rechaza con 400 y sin token con 401",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T23:21:41.592Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-8de8355682d893839d71",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 118,
+              "column": 5
+            },
+            {
+              "title": "CP-FLX-RNF05-16 (frontera): el sistema debe exigir el cuerpo del pedido que documenta Swagger",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 867,
+                      "error": {
+                        "message": "Error: omitir un campo obligatorio del cuerpo documentado debe responder 400\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                        "stack": "Error: omitir un campo obligatorio del cuerpo documentado debe responder 400\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js:151:109",
+                        "location": {
+                          "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js",
+                          "column": 109,
+                          "line": 151
+                        },
+                        "snippet": " \u001b[90m 149 |\u001b[39m             data\u001b[33m:\u001b[39m { restaurantId\u001b[33m:\u001b[39m \u001b[33mString\u001b[39m(restauranteId)\u001b[33m,\u001b[39m items\u001b[33m:\u001b[39m [{ productId\u001b[33m:\u001b[39m \u001b[33mString\u001b[39m(productoId)\u001b[33m,\u001b[39m quantity\u001b[33m:\u001b[39m \u001b[35m1\u001b[39m }] }\n \u001b[90m 150 |\u001b[39m         })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 151 |\u001b[39m         expect(sinMenuId\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m\"omitir un campo obligatorio del cuerpo documentado debe responder 400\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m400\u001b[39m)\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 152 |\u001b[39m     })\n \u001b[90m 153 |\u001b[39m })\n \u001b[90m 154 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js",
+                            "column": 109,
+                            "line": 151
+                          },
+                          "message": "Error: omitir un campo obligatorio del cuerpo documentado debe responder 400\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n  149 |             data: { restaurantId: String(restauranteId), items: [{ productId: String(productoId), quantity: 1 }] }\n  150 |         })\n> 151 |         expect(sinMenuId.status(), \"omitir un campo obligatorio del cuerpo documentado debe responder 400\").toBe(400)\n      |                                                                                                             ^\n  152 |     })\n  153 | })\n  154 |\n    at C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js:151:109"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T23:21:41.634Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\evidencia\\sistema-playwright-trazas\\CP-AF-RF07-RF08.e2e-RF-07--14a0d-edido-que-documenta-Swagger-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\evidencia\\sistema-playwright-trazas\\CP-AF-RF07-RF08.e2e-RF-07--14a0d-edido-que-documenta-Swagger-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\evidencia\\sistema-playwright-trazas\\CP-AF-RF07-RF08.e2e-RF-07--14a0d-edido-que-documenta-Swagger-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\naomi\\tests\\system\\CP-AF-RF07-RF08.e2e.spec.js",
+                        "column": 109,
+                        "line": 151
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-5a49745136f075cbd4ac",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 131,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T23:21:39.868Z",
+    "duration": 3007.643,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

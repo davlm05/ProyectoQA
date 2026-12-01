@@ -1,0 +1,62 @@
+== SonarQube Community 26.11.0 | analisis estatico del SUT ==
+Fecha: 2026-11-29T23:34:13Z
+Perfil de calidad: Sonar way (por defecto) | sources: src, excluidos node_modules y coverage
+
+--- proyecto restaurante-e2-api
+  bugs                      11
+  code_smells               0
+  cognitive_complexity      165
+  comment_lines_density     40.9
+  complexity                405
+  duplicated_blocks         0
+  duplicated_lines_density  0.0
+  files                     54
+  functions                 237
+  ncloc                     2461
+  reliability_rating        3.0
+  security_rating           3.0
+  sqale_debt_ratio          0.0
+  sqale_index               0
+  sqale_rating              1.0
+  vulnerabilities           2
+
+  Hallazgos:
+    javascript:S5689 | MINOR | VULNERABILITY | src/app.js:26 | This framework implicitly discloses version information by default. Make sure it is safe here.
+    javascript:S5122 | MAJOR | VULNERABILITY | src/app.js:32 | Make sure that enabling CORS is safe here.
+    javascript:S6544 | MAJOR | BUG | src/dao/mongo/ReservationMongoDAO.js:25 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S6544 | MAJOR | BUG | src/dao/mongo/ReservationMongoDAO.js:61 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S6544 | MAJOR | BUG | src/dao/mongo/ReservationMongoDAO.js:103 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S6544 | MAJOR | BUG | src/dao/mongo/ReservationMongoDAO.js:126 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S6544 | MAJOR | BUG | src/dao/mongo/ReservationMongoDAO.js:145 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S6544 | MAJOR | BUG | src/dao/postgres/ReservationPostgresDAO.js:16 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S6544 | MAJOR | BUG | src/dao/postgres/ReservationPostgresDAO.js:32 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S6544 | MAJOR | BUG | src/dao/postgres/ReservationPostgresDAO.js:54 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S6544 | MAJOR | BUG | src/dao/postgres/ReservationPostgresDAO.js:73 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S6544 | MAJOR | BUG | src/dao/postgres/ReservationPostgresDAO.js:91 | Promise-returning method provided where a void return was expected by extended/implemented type 'IRe
+    javascript:S9383 | MAJOR | BUG | src/server.js:42 | Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handl
+
+--- proyecto restaurante-e2-search
+  bugs                      1
+  code_smells               1
+  cognitive_complexity      29
+  comment_lines_density     28.4
+  complexity                50
+  duplicated_blocks         0
+  duplicated_lines_density  0.0
+  files                     8
+  functions                 27
+  ncloc                     308
+  reliability_rating        3.0
+  security_rating           3.0
+  sqale_debt_ratio          0.0
+  sqale_index               2
+  sqale_rating              1.0
+  vulnerabilities           3
+
+  Hallazgos:
+    javascript:S5332 | MINOR | VULNERABILITY | src/config/elastic.js:9 | Using http protocol is insecure. Use https instead.
+    javascript:S5689 | MINOR | VULNERABILITY | src/index.js:14 | This framework implicitly discloses version information by default. Make sure it is safe here.
+    javascript:S5122 | MAJOR | VULNERABILITY | src/index.js:17 | Make sure that enabling CORS is safe here.
+    javascript:S9383 | MAJOR | BUG | src/index.js:86 | Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handl
+    javascript:S7773 | MINOR | CODE_SMELL | src/productDataSource.js:109 | Prefer `Number.parseFloat` over `parseFloat`.
+

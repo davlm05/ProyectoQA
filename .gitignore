@@ -1,3 +1,53 @@
+# ---- Instrucciones del agente y enunciado del curso ----
 CLAUDE.md
 docs/
-qa/tools
+
+# Restos de la reorganizacion, pendientes de borrar
+_obsoleto/
+
+# ---- Dependencias y artefactos de build (regenerables) ----
+node_modules/
+coverage/
+dist/
+build/
+*.tsbuildinfo
+
+# ---- Cachés de herramientas ----
+__pycache__/
+*.py[cod]
+.scannerwork/
+.sonarqube/
+.jscpd/
+.eslintcache
+.cache/
+.npm/
+
+# ---- Credenciales y secretos (nunca se publican; ver anexo K) ----
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+.sonar-token
+!.env.example
+
+# ---- Salidas transitorias de las corridas de prueba ----
+# La evidencia que respalda el informe se versiona a mano en */evidencia/
+test-results/
+playwright-report/
+.last-run.json
+*.log
+npm-debug.log*
+
+# ---- Archivos temporales del sistema operativo y de Office ----
+desktop.ini
+Thumbs.db
+ehthumbs.db
+.DS_Store
+~$*
+*.tmp
+*.bak
+*~
+.idea/
+.vscode/
+naomi/.env.example

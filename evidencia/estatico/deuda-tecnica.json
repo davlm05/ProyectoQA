@@ -1,0 +1,198 @@
+{
+ "fecha": "2026-11-29T23:30:12.919Z",
+ "lineasDeCodigo": 2769,
+ "funciones": 264,
+ "funcionesSobreComplejidad10": 1,
+ "porcentajeFuncionesSobreComplejidad10": 0.38,
+ "duplicacionJscpd": 3.96,
+ "duplicacionSonar": 0,
+ "hallazgosEslintUnicos": 63,
+ "hallazgosEslintAccionables": 36,
+ "hallazgosEslintExcluidos": 27,
+ "remediacionMin": 1045,
+ "remediacionHoras": 17.42,
+ "costoDesarrolloHoras": 1329.1,
+ "razonDeudaPropia": 1.31,
+ "razonDeudaSonar": 0,
+ "umbral": {
+  "total": 5,
+  "parcial": 10
+ },
+ "clasificacion": "Total",
+ "detalleCostos": [
+  {
+   "origen": "SonarQube",
+   "regla": "javascript:S6544",
+   "hallazgos": 10,
+   "costoMin": 150,
+   "descripcion": "metodo que devuelve una promesa donde la interfaz declara retorno sincronico (los 10 metodos de los DAO de reservaciones)"
+  },
+  {
+   "origen": "ESLint",
+   "regla": "no-case-declarations",
+   "hallazgos": 12,
+   "costoMin": 120
+  },
+  {
+   "origen": "jscpd",
+   "regla": "clon compartidoEntreServicios",
+   "hallazgos": 1,
+   "costoMin": 120
+  },
+  {
+   "origen": "jscpd",
+   "regla": "clon compartidoEntreServicios",
+   "hallazgos": 1,
+   "costoMin": 120
+  },
+  {
+   "origen": "ESLint",
+   "regla": "max-lines-per-function",
+   "hallazgos": 1,
+   "costoMin": 60
+  },
+  {
+   "origen": "ESLint",
+   "regla": "complexity",
+   "hallazgos": 1,
+   "costoMin": 60
+  },
+  {
+   "origen": "ESLint",
+   "regla": "no-unused-vars",
+   "hallazgos": 10,
+   "costoMin": 50
+  },
+  {
+   "origen": "jscpd",
+   "regla": "clon mismoArchivo",
+   "hallazgos": 1,
+   "costoMin": 45
+  },
+  {
+   "origen": "ESLint",
+   "regla": "sonarjs/cors",
+   "hallazgos": 2,
+   "costoMin": 40
+  },
+  {
+   "origen": "SonarQube",
+   "regla": "javascript:S9383",
+   "hallazgos": 2,
+   "costoMin": 40,
+   "descripcion": "promesa sin await ni catch en el arranque de los dos servicios"
+  },
+  {
+   "origen": "ESLint",
+   "regla": "sonarjs/x-powered-by",
+   "hallazgos": 2,
+   "costoMin": 30
+  },
+  {
+   "origen": "ESLint",
+   "regla": "max-depth",
+   "hallazgos": 1,
+   "costoMin": 30
+  },
+  {
+   "origen": "jscpd",
+   "regla": "clon otros",
+   "hallazgos": 1,
+   "costoMin": 30
+  },
+  {
+   "origen": "jscpd",
+   "regla": "clon otros",
+   "hallazgos": 1,
+   "costoMin": 30
+  },
+  {
+   "origen": "jscpd",
+   "regla": "clon otros",
+   "hallazgos": 1,
+   "costoMin": 30
+  },
+  {
+   "origen": "jscpd",
+   "regla": "clon otros",
+   "hallazgos": 1,
+   "costoMin": 30
+  },
+  {
+   "origen": "ESLint",
+   "regla": "sonarjs/no-dead-store",
+   "hallazgos": 5,
+   "costoMin": 25
+  },
+  {
+   "origen": "ESLint",
+   "regla": "sonarjs/no-clear-text-protocols",
+   "hallazgos": 1,
+   "costoMin": 20
+  },
+  {
+   "origen": "ESLint",
+   "regla": "sonarjs/no-nested-conditional",
+   "hallazgos": 1,
+   "costoMin": 15
+  }
+ ],
+ "clones": [
+  {
+   "a": "api/src/config/redis.js",
+   "b": "search/src/config/redis.js",
+   "lineas": 18,
+   "tokens": 69,
+   "tipo": "compartidoEntreServicios",
+   "costoMin": 120
+  },
+  {
+   "a": "api/src/dao/interfaces/IMenuDAO.js",
+   "b": "api/src/dao/interfaces/IProductDAO.js",
+   "lineas": 18,
+   "tokens": 55,
+   "tipo": "otros",
+   "costoMin": 30
+  },
+  {
+   "a": "api/src/dao/interfaces/IOrderDAO.js",
+   "b": "api/src/dao/interfaces/IRestaurantDAO.js",
+   "lineas": 23,
+   "tokens": 72,
+   "tipo": "otros",
+   "costoMin": 30
+  },
+  {
+   "a": "api/src/dao/mongo/OrderMongoDAO.js",
+   "b": "api/src/dao/mongo/RestaurantMongoDAO.js",
+   "lineas": 34,
+   "tokens": 73,
+   "tipo": "otros",
+   "costoMin": 30
+  },
+  {
+   "a": "api/src/dao/mongo/ReservationMongoDAO.js",
+   "b": "api/src/dao/mongo/ReservationMongoDAO.js",
+   "lineas": 22,
+   "tokens": 73,
+   "tipo": "mismoArchivo",
+   "costoMin": 45
+  },
+  {
+   "a": "api/src/dao/postgres/MenuPostgresDAO.js",
+   "b": "api/src/dao/postgres/ProductPostgresDAO.js",
+   "lineas": 11,
+   "tokens": 56,
+   "tipo": "otros",
+   "costoMin": 30
+  },
+  {
+   "a": "api/src/middlewares/cache.js",
+   "b": "search/src/middlewares/cache.js",
+   "lineas": 86,
+   "tokens": 327,
+   "tipo": "compartidoEntreServicios",
+   "costoMin": 120
+  }
+ ]
+}

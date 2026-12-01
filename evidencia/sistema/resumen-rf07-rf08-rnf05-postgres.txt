@@ -1,0 +1,17 @@
+Evidencia de ejecucion - nivel sistema (Playwright) - alcance Naomi Ilama Gamboa (RF-07, RF-08, RNF-05)
+Fecha: 2026-11-29 17:34
+Commit del SUT auditado: e01e8eb
+Herramienta: Playwright 1.65.1
+Ambiente: SUT en http://localhost con DB_TYPE=postgres, datos sinteticos cargados
+
+[APROBADO] CP-AF-RF07-01 (camino feliz): reservar, consultar, modificar y cancelar como propietario
+[APROBADO] CP-AF-RF07-17 (negativo): sin token, modificar o cancelar una reservacion responde 401
+[APROBADO] CP-AF-RF08-14 (camino feliz): crear un pedido, consultarlo y cambiar su estado
+[APROBADO] CP-AF-RF08-15 (negativo): un pedido sin items se rechaza con 400 y sin token con 401
+[FALLIDO] CP-FLX-RNF05-16 (frontera): el sistema debe exigir el cuerpo del pedido que documenta Swagger
+    motivo: Error: omitir un campo obligatorio del cuerpo documentado debe responder 400 expect(received).toBe(expected) // Object.is equality Expected: 400 Received: 201
+
+RESUMEN: 4 aprobados, 1 fallidos, 5 total
+
+Trazas y capturas de los fallos: evidencia/sistema-playwright-trazas/
+Reporte navegable: evidencia/sistema-playwright-html-<motor>/index.html

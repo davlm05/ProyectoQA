@@ -1,0 +1,41 @@
+== Deuda tecnica del SUT (metrica M-04) ==
+Lineas de codigo analizadas (SonarQube, ncloc): 2769
+Funciones: 264 | con complejidad ciclomatica > 10: 1 (0.38 %)
+Duplicacion: 3.96 % (jscpd, 50 tokens) | 0 % (SonarQube, 100 tokens)
+Hallazgos unicos de ESLint: 63; accionables 36; excluidos por calibracion 27 (parametros de metodos abstractos de las interfaces DAO)
+
+Razon de deuda tecnica informada por SonarQube: 0 % (sqale_index 0 min en api y 2 min en search)
+Razon de deuda tecnica estimada con costos declarados: 1.31 %
+  remediacion estimada: 1045 min (17.42 h)
+  costo de desarrollo: 2769 lineas x 0,06 dias = 1329.1 h
+  clasificacion frente al umbral de M-04 (total <= 5 %, parcial <= 10 %): Total
+
+Composicion de la remediacion estimada:
+   150 min  SonarQube  javascript:S6544 (10)
+   120 min  ESLint     no-case-declarations (12)
+   120 min  jscpd      clon compartidoEntreServicios (1)
+   120 min  jscpd      clon compartidoEntreServicios (1)
+    60 min  ESLint     max-lines-per-function (1)
+    60 min  ESLint     complexity (1)
+    50 min  ESLint     no-unused-vars (10)
+    45 min  jscpd      clon mismoArchivo (1)
+    40 min  ESLint     sonarjs/cors (2)
+    40 min  SonarQube  javascript:S9383 (2)
+    30 min  ESLint     sonarjs/x-powered-by (2)
+    30 min  ESLint     max-depth (1)
+    30 min  jscpd      clon otros (1)
+    30 min  jscpd      clon otros (1)
+    30 min  jscpd      clon otros (1)
+    30 min  jscpd      clon otros (1)
+    25 min  ESLint     sonarjs/no-dead-store (5)
+    20 min  ESLint     sonarjs/no-clear-text-protocols (1)
+    15 min  ESLint     sonarjs/no-nested-conditional (1)
+
+Clones detectados:
+  18 lineas / 69 tokens  api/src/config/redis.js <-> search/src/config/redis.js  [compartidoEntreServicios]
+  18 lineas / 55 tokens  api/src/dao/interfaces/IMenuDAO.js <-> api/src/dao/interfaces/IProductDAO.js  [otros]
+  23 lineas / 72 tokens  api/src/dao/interfaces/IOrderDAO.js <-> api/src/dao/interfaces/IRestaurantDAO.js  [otros]
+  34 lineas / 73 tokens  api/src/dao/mongo/OrderMongoDAO.js <-> api/src/dao/mongo/RestaurantMongoDAO.js  [otros]
+  22 lineas / 73 tokens  api/src/dao/mongo/ReservationMongoDAO.js <-> api/src/dao/mongo/ReservationMongoDAO.js  [mismoArchivo]
+  11 lineas / 56 tokens  api/src/dao/postgres/MenuPostgresDAO.js <-> api/src/dao/postgres/ProductPostgresDAO.js  [otros]
+  86 lineas / 327 tokens  api/src/middlewares/cache.js <-> search/src/middlewares/cache.js  [compartidoEntreServicios]

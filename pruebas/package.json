@@ -1,0 +1,39 @@
+{
+  "name": "auditoria-restaurante-e2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pruebas de auditoria y validacion del SUT Restaurante E2 (IC-6831)",
+  "scripts": {
+    "test": "jest && playwright test",
+    "test:unitarias": "jest unitarias",
+    "test:integracion": "jest integracion",
+    "test:sistema": "playwright test",
+    "test:seguridad": "node --test \"seguridad/*.test.js\"",
+    "perf:ep01": "k6 run rendimiento/k6/ep01-restaurants.js",
+    "perf:ep01b": "k6 run rendimiento/k6/ep01b-desglose.js",
+    "perf:ep02": "k6 run rendimiento/k6/ep02-search.js",
+    "estatico": "node estatico/analisis.js",
+    "duplicacion": "jscpd --config estatico/jscpd.json"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testTimeout": 30000,
+    "roots": [
+      "<rootDir>/unitarias",
+      "<rootDir>/integracion"
+    ],
+    "testPathIgnorePatterns": [
+      "/node_modules/"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "jest": "^30.3.0",
+    "jscpd": "^5.4.3",
+    "mongodb": "^7.9.1",
+    "pg": "^8.23.1"
+  }
+}

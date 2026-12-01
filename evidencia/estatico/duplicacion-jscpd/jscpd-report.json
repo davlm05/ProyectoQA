@@ -1,0 +1,299 @@
+{
+  "duplicates": [
+    {
+      "firstFile": {
+        "end": 22,
+        "endLoc": {
+          "column": 20,
+          "line": 22,
+          "position": 593
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\config\\redis.js",
+        "start": 5,
+        "startLoc": {
+          "column": 0,
+          "line": 5,
+          "position": 101
+        }
+      },
+      "format": "javascript",
+      "fragment": "const { createClient } = require(\"redis\")\n\nconst client = createClient({\n    url: process.env.REDIS_URL || \"redis://localhost:6379\"\n})\n\nclient.on(\"error\", (err) => console.error(\"Redis Client Error:\", err))\n\n/**\n * Establece la conexión con Redis si no está abierta.\n * Múltiples llamadas no crean conexiones duplicadas.\n * @async\n * @returns {Promise<void>}\n */\nasync function connectRedis() {\n    if (!client.isOpen) {\n        await client.connect()\n        console.log(\"Redis connected (API)\")",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 18,
+      "secondFile": {
+        "end": 22,
+        "endLoc": {
+          "column": 20,
+          "line": 22,
+          "position": 593
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\search\\src\\config\\redis.js",
+        "start": 5,
+        "startLoc": {
+          "column": 0,
+          "line": 5,
+          "position": 101
+        }
+      },
+      "tokens": 69
+    },
+    {
+      "firstFile": {
+        "end": 32,
+        "endLoc": {
+          "column": 16,
+          "line": 32,
+          "position": 680
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\interfaces\\IMenuDAO.js",
+        "start": 15,
+        "startLoc": {
+          "column": 38,
+          "line": 15,
+          "position": 357
+        }
+      },
+      "format": "javascript",
+      "fragment": "    async getByRestaurant(restaurantId) { \n        throw new Error(\"Not implemented\") \n    }\n\n    async create(data) { \n        throw new Error(\"Not implemented\")\n    }\n\n    async update(id, data) { \n        throw new Error(\"Not implemented\") \n    }\n\n    async delete(id) { \n        throw new Error(\"Not implemented\") \n    }\n}\n\nmodule.exports = IMenuDAO",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 18,
+      "secondFile": {
+        "end": 28,
+        "endLoc": {
+          "column": 16,
+          "line": 28,
+          "position": 587
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\interfaces\\IProductDAO.js",
+        "start": 11,
+        "startLoc": {
+          "column": 20,
+          "line": 11,
+          "position": 271
+        }
+      },
+      "tokens": 55
+    },
+    {
+      "firstFile": {
+        "end": 28,
+        "endLoc": {
+          "column": 16,
+          "line": 28,
+          "position": 619
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\interfaces\\IOrderDAO.js",
+        "start": 6,
+        "startLoc": {
+          "column": 16,
+          "line": 6,
+          "position": 166
+        }
+      },
+      "format": "javascript",
+      "fragment": "class IOrderDAO {\n    async getAll() {\n        throw new Error(\"Method not implemented\")\n    }\n\n    async getById(id) {\n        throw new Error(\"Method not implemented\")\n    }\n\n    async create(data) {\n        throw new Error(\"Method not implemented\")\n    }\n    \n    async update(id, data) {\n        throw new Error(\"Method not implemented\")\n    }\n\n    async delete(id) {\n        throw new Error(\"Method not implemented\")\n    }\n}\n\nmodule.exports = IOrderDAO",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 23,
+      "secondFile": {
+        "end": 28,
+        "endLoc": {
+          "column": 16,
+          "line": 28,
+          "position": 594
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\interfaces\\IRestaurantDAO.js",
+        "start": 6,
+        "startLoc": {
+          "column": 21,
+          "line": 6,
+          "position": 185
+        }
+      },
+      "tokens": 72
+    },
+    {
+      "firstFile": {
+        "end": 52,
+        "endLoc": {
+          "column": 18,
+          "line": 52,
+          "position": 1779
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\mongo\\OrderMongoDAO.js",
+        "start": 19,
+        "startLoc": {
+          "column": 37,
+          "line": 19,
+          "position": 633
+        }
+      },
+      "format": "javascript",
+      "fragment": "        return db.collection(\"orders\")\n    }\n\n    /**\n     * Obtiene todas las órdenes ordenadas por ID.\n     * @returns {Promise<Array>}\n     */\n    async getAll() {\n        const col = await this.getCollection()\n        return await col.find().sort({ _id: 1 }).toArray()\n    }\n\n    /**\n     * Busca una orden por su ID.\n     * @param {string} id\n     * @returns {Promise<Object|null>}\n     */\n    async getById(id) {\n        const col = await this.getCollection()\n        return await col.findOne({ _id: new ObjectId(id) })\n    }\n\n     /**\n     * Crea una orden validando existencia de cada producto en el restaurante.\n     * Calcula el total sumando precio * cantidad de cada ítem.\n     * @param {Object} data\n     * @param {string} data.userId - ID del usuario\n     * @param {string} data.restaurantId - ID del restaurante\n     * @param {string} [data.reservationId] - ID de reserva asociada\n     * @param {boolean} [data.pickup=false] - Indica si es para llevar\n     * @param {Array<{menuId, productId, quantity}>} data.items - Ítems de la orden\n     * @returns {Promise<Object>} Orden creada con items enriquecidos\n     */\n    async create({ userId, restaurantId, reservationId, pickup, items }) {",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 34,
+      "secondFile": {
+        "end": 49,
+        "endLoc": {
+          "column": 18,
+          "line": 49,
+          "position": 1422
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\mongo\\RestaurantMongoDAO.js",
+        "start": 19,
+        "startLoc": {
+          "column": 42,
+          "line": 19,
+          "position": 643
+        }
+      },
+      "tokens": 73
+    },
+    {
+      "firstFile": {
+        "end": 51,
+        "endLoc": {
+          "column": 13,
+          "line": 51,
+          "position": 1609
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\mongo\\ReservationMongoDAO.js",
+        "start": 30,
+        "startLoc": {
+          "column": 12,
+          "line": 30,
+          "position": 919
+        }
+      },
+      "format": "javascript",
+      "fragment": "            {\n                $lookup: {\n                    from: \"users\",\n                    localField: \"user_id\",\n                    foreignField: \"_id\",\n                    as: \"guest\"\n                }\n            },\n            {\n                $lookup: {\n                    from: \"restaurants\",\n                    localField: \"restaurant_id\",\n                    foreignField: \"_id\",\n                    as: \"restaurant\"\n                }\n            },\n            {\n                $addFields: {\n                    guest: { $arrayElemAt: [\"$guest.name\", 0] },\n                    restaurant: { $arrayElemAt: [\"$restaurant.name\", 0] }\n                }\n            },",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 22,
+      "secondFile": {
+        "end": 87,
+        "endLoc": {
+          "column": 13,
+          "line": 87,
+          "position": 2726
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\mongo\\ReservationMongoDAO.js",
+        "start": 66,
+        "startLoc": {
+          "column": 12,
+          "line": 66,
+          "position": 2036
+        }
+      },
+      "tokens": 73
+    },
+    {
+      "firstFile": {
+        "end": 96,
+        "endLoc": {
+          "column": 8,
+          "line": 96,
+          "position": 2533
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\postgres\\MenuPostgresDAO.js",
+        "start": 86,
+        "startLoc": {
+          "column": 4,
+          "line": 86,
+          "position": 2284
+        }
+      },
+      "format": "javascript",
+      "fragment": "    if (data.name !== undefined) {\n      fields.push(`name = $${i++}`)\n      values.push(data.name)\n    }\n\n    if (data.description !== undefined) {\n      fields.push(`description = $${i++}`)\n      values.push(data.description)\n    }\n\n    if (fields.length === 0) {",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 11,
+      "secondFile": {
+        "end": 86,
+        "endLoc": {
+          "column": 8,
+          "line": 86,
+          "position": 2543
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\dao\\postgres\\ProductPostgresDAO.js",
+        "start": 78,
+        "startLoc": {
+          "column": 4,
+          "line": 78,
+          "position": 2298
+        }
+      },
+      "tokens": 56
+    },
+    {
+      "firstFile": {
+        "end": 91,
+        "endLoc": {
+          "column": 1,
+          "line": 91,
+          "position": 2812
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\api\\src\\middlewares\\cache.js",
+        "start": 6,
+        "startLoc": {
+          "column": 0,
+          "line": 6,
+          "position": 173
+        }
+      },
+      "format": "javascript",
+      "fragment": "const { client, connectRedis } = require(\"../config/redis\")\n\n/**\n * Cachea respuestas GET en Redis con TTL configurable.\n * Intercepta res.json para almacenar el resultado antes de enviarlo.\n * @param {number} [ttlSeconds=60] - Tiempo de vida en segundos\n * @returns {Function} Middleware de Express\n */\nfunction cache(ttlSeconds = 60) {\n    return async (req, res, next) => {\n        // Solo cachear GET\n        if (req.method !== \"GET\") {\n            return next()\n        }\n\n        const key = `cache:${req.method}:${req.originalUrl}`\n\n        try {\n            await connectRedis()\n            const cached = await client.get(key)\n\n            if (cached) {\n                console.log(`[CACHE HIT] ${key}`)\n                return res.json(JSON.parse(cached))\n            }\n\n            // Interceptar res.json para guardar en caché\n            const originalJson = res.json.bind(res)\n            res.json = (data) => {\n                client.setEx(key, ttlSeconds, JSON.stringify(data))\n                    .catch(err => console.error(\"Redis set error:\", err))\n                return originalJson(data)\n            }\n\n            console.log(`[CACHE MISS] ${key}`)\n            next()\n\n        } catch (error) {\n            console.error(\"Cache middleware error:\", error)\n            next()\n        }\n    }\n}\n\n/**\n * Elimina claves de caché que coincidan con un patrón.\n * @param {string} pattern - Patrón de claves, ej: \"cache:GET:/products*\"\n * @returns {Promise<void>}\n */\nasync function invalidateCache(pattern) {\n    try {\n        await connectRedis()\n        const keys = await client.keys(pattern)\n        if (keys.length > 0) {\n            await client.del(keys)\n            console.log(`[CACHE INVALIDATE] ${keys.length} keys: ${pattern}`)\n        }\n    } catch (error) {\n        console.error(\"Cache invalidate error:\", error)\n    }\n}\n\n/**\n * Middleware que invalida caché automáticamente tras una respuesta exitosa (status < 400).\n * Útil para operaciones POST/PUT/DELETE que modifican recursos cacheados.\n * @param {string} pattern - Patrón de claves a invalidar\n * @returns {Function} Middleware de Express\n */\nfunction invalidateOnSuccess(pattern) {\n    return async (req, res, next) => {\n        const originalJson = res.json.bind(res)\n        res.json = async (data) => {\n            if (res.statusCode < 400) {\n                await invalidateCache(pattern)\n            }\n            return originalJson(data)\n        }\n        next()\n    }\n}\n\nmodule.exports = { \n    cache, \n    invalidateCache, \n    invalidateOnSuccess \n}",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 86,
+      "secondFile": {
+        "end": 88,
+        "endLoc": {
+          "column": 1,
+          "line": 88,
+          "position": 2558
+        },
+        "name": "\\\\?\\C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\proyecto\\microservices\\search\\src\\middlewares\\cache.js",
+        "start": 6,
+        "startLoc": {
+          "column": 0,
+          "line": 6,
+          "position": 180
+        }
+      },
+      "tokens": 327
+    }
+  ],
+  "statistics": {
+    "detectionDate": "2026-11-29T23:29:44.863Z",
+    "formats": {
+      "javascript": {
+        "clones": 7,
+        "duplicatedLines": 212,
+        "duplicatedTokens": 725,
+        "lines": 5352,
+        "newClones": 0,
+        "newDuplicatedLines": 0,
+        "percentage": 3.961136023916293,
+        "percentageTokens": 4.736395113346835,
+        "sources": 61,
+        "tokens": 15307
+      }
+    },
+    "total": {
+      "clones": 7,
+      "duplicatedLines": 212,
+      "duplicatedTokens": 725,
+      "lines": 5352,
+      "newClones": 0,
+      "newDuplicatedLines": 0,
+      "percentage": 3.961136023916293,
+      "percentageTokens": 4.736395113346835,
+      "sources": 61,
+      "tokens": 15307
+    }
+  }
+}

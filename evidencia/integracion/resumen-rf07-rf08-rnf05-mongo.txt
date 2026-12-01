@@ -1,0 +1,32 @@
+Evidencia de ejecucion de integracion (DB_TYPE=mongo) - alcance Naomi Ilama Gamboa (RF-07, RF-08, RNF-05)
+Fecha: 2026-11-29 17:27
+Commit del SUT auditado: e01e8eb
+
+Como leer este reporte:
+  APROBADO  el caso verifico el comportamiento esperado y se cumplio.
+  FALLIDO   el caso esta declarado con it.failing: afirma el resultado esperado,
+            el SUT no lo cumple y la falla esperada es la evidencia del defecto.
+            Jest lo cuenta como "passed" porque la falla era la prediccion.
+  FALLIDO (no esperado)  el caso afirmaba lo correcto y fallo sin estar previsto.
+  BLOQUEADO el caso no se ejecuto por falta de ambiente. Jest lo omite.
+
+--- tests/integration/CP-RF07-RF08-RNF05.integration.test.js
+  [FALLIDO (no esperado)] CP-FLX-RNF05-13 (frontera): la reservacion creada queda a nombre del usuario autenticado
+  [FALLIDO (no esperado)] CP-AF-RF07-11 (camino feliz): el propietario modifica su reservacion y el cambio queda persistido
+  [APROBADO] CP-AF-RF07-12 (negativo): otra persona no puede cancelar la reservacion y el estado no cambia
+  [FALLIDO (no esperado)] CP-AF-RF07-13 (camino feliz): el propietario cancela su reservacion y queda cancelada en la base
+  [FALLIDO (no esperado)] CP-AF-RF07-14 (negativo): una reservacion cancelada no sigue apareciendo en el listado
+  [APROBADO] CP-AF-RF07-15 (negativo): una reservacion inexistente responde 404 y no 403 ni 500
+  [FALLIDO (no esperado)] CP-AF-RF07-16 (frontera): un identificador con formato invalido responde 400 o 404, nunca 500
+  [APROBADO] CP-AF-RF08-10 (camino feliz): el pedido con un item queda persistido con su total y sus items
+  [APROBADO] CP-AF-RF08-11 (negativo): un pedido sin items se rechaza con 400 y no se persiste nada
+  [FALLIDO (no esperado)] CP-AF-RF08-12 (negativo): un item sin menuId incumple el cuerpo documentado y debe rechazarse con 400
+  [FALLIDO (no esperado)] CP-AF-RF08-16 (frontera): un pedido no debe aceptar productos que no pertenecen al restaurante indicado
+  [FALLIDO (no esperado)] CP-FLX-RNF05-14 (frontera): el pedido queda a nombre del usuario autenticado
+  [FALLIDO (no esperado)] CP-AF-RF08-13 (negativo): un producto inexistente no debe producir un error no controlado
+
+RESUMEN POR ESTADO DE CASO
+  Aprobados : 4
+  Fallidos  : 9  (cada uno con su defecto registrado)
+  Bloqueados: 0
+  Total     : 13

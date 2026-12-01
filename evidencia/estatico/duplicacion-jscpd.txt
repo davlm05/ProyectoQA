@@ -1,0 +1,32 @@
+Using config from estatico/jscpd.json
+[1mClone found (javascript)[22m
+ - [1m[32m\\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\config\redis.js[39m[22m [5:1 - 22:21] (18 lines, 69 tokens)
+   \\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\search\src\config\redis.js [5:1 - 22:21]
+[1mClone found (javascript)[22m
+ - [1m[32m\\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\interfaces\IMenuDAO.js[39m[22m [15:39 - 32:17] (18 lines, 55 tokens)
+   \\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\interfaces\IProductDAO.js [11:21 - 28:17]
+[1mClone found (javascript)[22m
+ - [1m[32m\\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\interfaces\IOrderDAO.js[39m[22m [6:17 - 28:17] (23 lines, 72 tokens)
+   \\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\interfaces\IRestaurantDAO.js [6:22 - 28:17]
+[1mClone found (javascript)[22m
+ - [1m[32m\\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\mongo\OrderMongoDAO.js[39m[22m [19:38 - 52:19] (34 lines, 73 tokens)
+   \\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\mongo\RestaurantMongoDAO.js [19:43 - 49:19]
+[1mClone found (javascript)[22m
+ - [1m[32m\\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\mongo\ReservationMongoDAO.js[39m[22m [30:13 - 51:14] (22 lines, 73 tokens)
+   \\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\mongo\ReservationMongoDAO.js [66:13 - 87:14]
+[1mClone found (javascript)[22m
+ - [1m[32m\\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\postgres\MenuPostgresDAO.js[39m[22m [86:5 - 96:9] (11 lines, 56 tokens)
+   \\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\dao\postgres\ProductPostgresDAO.js [78:5 - 86:9]
+[1mClone found (javascript)[22m
+ - [1m[32m\\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\api\src\middlewares\cache.js[39m[22m [6:1 - 91:2] (86 lines, 327 tokens)
+   \\?\C:\Users\lopez\OneDrive\Documentos\TEC\8_Semestre\QA\Proyecto\proyecto\microservices\search\src\middlewares\cache.js [6:1 - 88:2]
+[90m┌────────────┬────────────────┬─────────────┬──────────────┬──────────────┬──────────────────┬───────────────────┐[39m
+[90m│[39m[31m Format     [39m[90m│[39m[31m Files analyzed [39m[90m│[39m[31m Total lines [39m[90m│[39m[31m Total tokens [39m[90m│[39m[31m Clones found [39m[90m│[39m[31m Duplicated lines [39m[90m│[39m[31m Duplicated tokens [39m[90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m javascript [90m│[39m 61             [90m│[39m 5352        [90m│[39m 15307        [90m│[39m 7            [90m│[39m 212 (3.96%)      [90m│[39m 725 (4.74%)       [90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m [1mTotal:[22m     [90m│[39m 61             [90m│[39m 5352        [90m│[39m 15307        [90m│[39m 7            [90m│[39m 212 (3.96%)      [90m│[39m 725 (4.74%)       [90m│[39m
+[90m└────────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘[39m
+[90mFound 7 clones.[39m
+[32mJSON report saved to ./evidencia/duplicacion\jscpd-report.json[39m
+[90mtime: 25.192ms[39m

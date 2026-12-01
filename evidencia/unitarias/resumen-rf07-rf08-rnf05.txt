@@ -1,0 +1,55 @@
+Evidencia de ejecucion de pruebas unitarias - alcance Naomi Ilama Gamboa (RF-07, RF-08, RNF-05)
+Fecha: 2026-11-29 17:27
+Commit del SUT auditado: e01e8eb
+
+Como leer este reporte:
+  APROBADO  el caso verifico el comportamiento esperado y se cumplio.
+  FALLIDO   el caso esta declarado con it.failing: afirma el resultado esperado,
+            el SUT no lo cumple y la falla esperada es la evidencia del defecto.
+            Jest lo cuenta como "passed" porque la falla era la prediccion.
+  FALLIDO (no esperado)  el caso afirmaba lo correcto y fallo sin estar previsto.
+  BLOQUEADO el caso no se ejecuto por falta de ambiente. Jest lo omite.
+
+--- tests/unit/CP-AF-RF07-motores.test.js
+  [FALLIDO] CP-AF-RF07-07 (frontera): una actualizacion parcial debe conservar los campos no enviados en PostgreSQL
+  [APROBADO] en MongoDB la misma actualizacion parcial si conserva los campos no enviados
+  [FALLIDO] CP-AF-RF07-08 (frontera): una reservacion cancelada no debe seguir apareciendo en el listado
+  [FALLIDO] CP-AF-RF07-09 (frontera): en MongoDB el listado tampoco excluye las reservaciones canceladas
+  [FALLIDO] CP-AF-RF07-10 (frontera): en MongoDB debe poderse fijar party_size = 0 y vaciar las notas
+  [APROBADO] CP-FLX-RNF05-10 (frontera): el identificador de la reservacion se llama distinto en cada motor
+
+--- tests/unit/CP-AF-RF07-propiedad.test.js
+  [APROBADO] CP-AF-RF07-02: una persona distinta del propietario no puede modificar la reservacion
+  [APROBADO] CP-AF-RF07-03: una persona distinta del propietario no puede cancelar la reservacion
+  [APROBADO] CP-AF-RF07-04: el propietario si puede modificar y cancelar su reservacion
+  [APROBADO] CP-AF-RF07-05: una reservacion inexistente responde 404 y no 403
+  [FALLIDO] CP-AF-RF07-06 (frontera): la verificacion de propiedad debe reconocer al propietario cuando el identificador no es una cadena primitiva
+
+--- tests/unit/CP-AF-RF08-pedidos.test.js
+  [APROBADO] CP-AF-RF08-02: un pedido con la lista de items vacia se rechaza con 400
+  [APROBADO] CP-AF-RF08-03: un pedido sin el campo items se rechaza con 400 y no llega al DAO
+  [APROBADO] CP-AF-RF08-01 (camino feliz): con un item valido el pedido se crea y el total es precio por cantidad
+  [FALLIDO] CP-AF-RF08-04 (negativo): un producto inexistente debe producir un error de cliente (400 o 404), no un error no controlado
+  [FALLIDO] CP-AF-RF08-05 (frontera): una cantidad de 0 o negativa debe rechazarse antes de crear el pedido
+  [APROBADO] y el total que resulta de una cantidad negativa es negativo: el pedido queda con un total invalido
+  [FALLIDO] CP-AF-RF08-06 (frontera): el mismo cuerpo de peticion debe crear el pedido en los dos motores (RNF-05)
+  [APROBADO] CP-AF-RF08-07 (camino feliz): en MongoDB, con menuId en cada item, el pedido se crea con total y items enriquecidos
+  [FALLIDO] CP-AF-RF08-08 (frontera): la respuesta de creacion debe incluir los items en los dos motores
+  [APROBADO] CP-AF-RF08-09 (negativo): la validacion del minimo de items esta duplicada en el controlador y en el service
+
+--- tests/unit/CP-FLX-RNF05-intercambiabilidad.test.js
+  [APROBADO] CP-FLX-RNF05-01 (camino feliz): con DB_TYPE=postgres la fabrica entrega las seis implementaciones de PostgreSQL
+  [APROBADO] CP-FLX-RNF05-02 (camino feliz): con DB_TYPE=mongo la fabrica entrega las seis implementaciones de MongoDB
+  [APROBADO] CP-FLX-RNF05-03 (negativo): un motor no soportado falla de inmediato y con un mensaje explicito
+  [APROBADO] CP-FLX-RNF05-04 (frontera): sin DB_TYPE la fabrica usa el valor por defecto documentado en el README del sistema
+  [APROBADO] CP-FLX-RNF05-05 (frontera): las seis implementaciones cumplen la interfaz que declaran
+  [APROBADO] CP-FLX-RNF05-06 (frontera): la logica de negocio no contiene condiciones especificas de un motor
+  [FALLIDO] CP-FLX-RNF05-11 (frontera): la identidad del usuario autenticado debe quedar disponible con los dos motores
+  [APROBADO] con DB_TYPE=postgres el mismo middleware si deja la identidad disponible
+  [FALLIDO] CP-FLX-RNF05-12 (frontera): el controlador debe usar la misma identidad al crear y al verificar la propiedad
+
+RESUMEN POR ESTADO DE CASO
+  Aprobados : 19
+  Fallidos  : 11  (cada uno con su defecto registrado)
+  Bloqueados: 0
+  Total     : 30

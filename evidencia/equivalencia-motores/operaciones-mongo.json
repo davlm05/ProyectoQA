@@ -1,0 +1,241 @@
+{
+ "motor": "mongo",
+ "fecha": "2026-11-29T23:25:32.826Z",
+ "operaciones": 20,
+ "registro": [
+  {
+   "id": "OP-01",
+   "descripcion": "GET /api/restaurants",
+   "status": 200,
+   "contrato": {
+    "_id": "string",
+    "address": "string",
+    "created_at": "string",
+    "description": "string",
+    "menus": "array",
+    "name": "string",
+    "updated_at": "string"
+   }
+  },
+  {
+   "id": "OP-02",
+   "descripcion": "GET /api/menus",
+   "status": 200,
+   "contrato": {
+    "_id": "string",
+    "created_at": "string",
+    "description": "string",
+    "name": "string",
+    "products": "array",
+    "restaurant_id": "string",
+    "restaurant_name": "string"
+   }
+  },
+  {
+   "id": "OP-03",
+   "descripcion": "GET /api/products",
+   "status": 200,
+   "contrato": {
+    "created_at": "string",
+    "description": "string",
+    "is_available": "boolean",
+    "menu_id": "string",
+    "menu_name": "string",
+    "name": "string",
+    "price": "number",
+    "product_id": "string",
+    "restaurant_id": "string",
+    "restaurant_name": "string"
+   }
+  },
+  {
+   "id": "OP-04",
+   "descripcion": "POST /api/reservations (usuario)",
+   "status": 201,
+   "contrato": {
+    "_id": "string",
+    "created_at": "string",
+    "notes": "string",
+    "party_size": "number",
+    "reservation_date": "string",
+    "restaurant_id": "string",
+    "status": "string",
+    "user_id": "string"
+   }
+  },
+  {
+   "id": "OP-05",
+   "descripcion": "GET /api/reservations/:id",
+   "status": 200,
+   "contrato": {
+    "_id": "string",
+    "created_at": "string",
+    "notes": "string",
+    "party_size": "number",
+    "reservation_date": "string",
+    "restaurant": "string",
+    "restaurant_id": "string",
+    "status": "string",
+    "user_id": "string"
+   }
+  },
+  {
+   "id": "OP-06",
+   "descripcion": "PUT /api/reservations/:id (propietario)",
+   "status": 403,
+   "contrato": {
+    "error": "string"
+   }
+  },
+  {
+   "id": "OP-07",
+   "descripcion": "PUT /api/reservations/:id (otra persona)",
+   "status": 403,
+   "contrato": {
+    "error": "string"
+   }
+  },
+  {
+   "id": "OP-08",
+   "descripcion": "DELETE /api/reservations/:id (propietario)",
+   "status": 403,
+   "contrato": {
+    "error": "string"
+   }
+  },
+  {
+   "id": "OP-09",
+   "descripcion": "PUT /api/reservations/:id inexistente",
+   "status": 404,
+   "contrato": {
+    "error": "string"
+   }
+  },
+  {
+   "id": "OP-10",
+   "descripcion": "DELETE /api/reservations/:id con formato invalido",
+   "status": 500,
+   "contrato": {
+    "error": "string"
+   }
+  },
+  {
+   "id": "OP-11",
+   "descripcion": "PUT /api/reservations/:id sin token",
+   "status": 401,
+   "contrato": "string"
+  },
+  {
+   "id": "OP-12",
+   "descripcion": "POST /api/orders (cuerpo completo)",
+   "status": 201,
+   "contrato": {
+    "_id": "string",
+    "created_at": "string",
+    "items": "array",
+    "pickup": "boolean",
+    "reservation_id": "null",
+    "restaurant_id": "string",
+    "status": "string",
+    "total": "number",
+    "user_id": "string"
+   }
+  },
+  {
+   "id": "OP-13",
+   "descripcion": "GET /api/orders/:id",
+   "status": 200,
+   "contrato": {
+    "_id": "string",
+    "created_at": "string",
+    "items": "array",
+    "pickup": "boolean",
+    "reservation_id": "null",
+    "restaurant_id": "string",
+    "status": "string",
+    "total": "number",
+    "user_id": "string"
+   }
+  },
+  {
+   "id": "OP-14",
+   "descripcion": "POST /api/orders con items vacio",
+   "status": 400,
+   "contrato": {
+    "error": "string"
+   }
+  },
+  {
+   "id": "OP-15",
+   "descripcion": "POST /api/orders sin menuId en el item",
+   "status": 500,
+   "contrato": {
+    "error": "string"
+   }
+  },
+  {
+   "id": "OP-16",
+   "descripcion": "POST /api/orders con producto inexistente",
+   "status": 500,
+   "contrato": {
+    "error": "string"
+   }
+  },
+  {
+   "id": "OP-17",
+   "descripcion": "POST /api/orders con producto de otro restaurante",
+   "status": 500,
+   "contrato": {
+    "error": "string"
+   }
+  },
+  {
+   "id": "OP-18",
+   "descripcion": "PUT /api/orders/:id (admin cambia estado)",
+   "status": 200,
+   "contrato": {
+    "_id": "string",
+    "created_at": "string",
+    "items": "array",
+    "pickup": "boolean",
+    "reservation_id": "null",
+    "restaurant_id": "string",
+    "status": "string",
+    "total": "number",
+    "user_id": "string"
+   }
+  },
+  {
+   "id": "OP-19",
+   "descripcion": "GET /api/orders",
+   "status": 200,
+   "contrato": {
+    "_id": "string",
+    "created_at": "string",
+    "items": "array",
+    "pickup": "boolean",
+    "reservation_id": "null",
+    "restaurant_id": "string",
+    "status": "string",
+    "total": "number",
+    "user_id": "string"
+   }
+  },
+  {
+   "id": "OP-20",
+   "descripcion": "GET /api/reservations",
+   "status": 200,
+   "contrato": {
+    "_id": "string",
+    "created_at": "string",
+    "notes": "string",
+    "party_size": "number",
+    "reservation_date": "string",
+    "restaurant": "string",
+    "restaurant_id": "string",
+    "status": "string",
+    "user_id": "string"
+   }
+  }
+ ]
+}

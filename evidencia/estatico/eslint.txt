@@ -1,0 +1,53 @@
+== Modulo api ==
+Funciones analizadas: 237
+Funciones con complejidad > 10: 1 (0.42 %)
+Complejidad ciclomatica total: 445 | promedio 1.88 | maxima 11
+Hallazgos del perfil: 70
+  no-unused-vars: 41
+  no-case-declarations: 12
+  sonarjs/no-unused-vars: 7
+  sonarjs/no-dead-store: 5
+  sonarjs/x-powered-by: 1
+  sonarjs/cors: 1
+  max-lines-per-function: 1
+  complexity: 1
+  sonarjs/no-nested-conditional: 1
+Funciones mas complejas:
+  11  api/src/middlewares/requireRole.js:12  Arrow function
+  8  api/src/dao/mongo/OrderMongoDAO.js:52  Async method 'create'
+  7  api/src/controllers/authController.js:41  Async function 'register'
+  7  api/src/controllers/usersController.js:54  Async function 'updateUser'
+  7  api/src/dao/postgres/OrderPostgresDAO.js:73  Async method 'create'
+  7  api/src/dao/postgres/ProductPostgresDAO.js:69  Async method 'update'
+  7  api/src/services/keycloakService.js:18  Arrow function
+  6  api/src/dao/mongo/MenuMongoDAO.js:114  Async method 'update'
+  6  api/src/dao/mongo/ProductMongoDAO.js:25  Async method 'getAll'
+  6  api/src/dao/mongo/ProductMongoDAO.js:113  Async method 'update'
+
+== Modulo search ==
+Funciones analizadas: 27
+Funciones con complejidad > 10: 0 (0 %)
+Complejidad ciclomatica total: 53 | promedio 1.96 | maxima 8
+Hallazgos del perfil: 7
+  no-unused-vars: 2
+  sonarjs/no-clear-text-protocols: 1
+  sonarjs/x-powered-by: 1
+  sonarjs/cors: 1
+  max-depth: 1
+  sonarjs/no-unused-vars: 1
+Funciones mas complejas:
+  8  search/src/productDataSource.js:33  Async method 'getFromMongo'
+  4  search/src/middlewares/cache.js:14  Async arrow function
+  4  search/src/productDataSource.js:13  Async method 'getProducts'
+  3  search/src/middlewares/cache.js:53  Async function 'invalidateCache'
+  3  search/src/searchController.js:15  Async function 'searchByText'
+  3  search/src/searchController.js:69  Async function 'reindex'
+  2  search/src/config/elastic.js:18  Async function 'ensureIndex'
+  2  search/src/config/redis.js:19  Async function 'connectRedis'
+  2  search/src/index.js:74  Async function 'start'
+  2  search/src/middlewares/cache.js:13  Function 'cache'
+
+== Total (los dos microservicios) ==
+Funciones: 264
+Funciones con complejidad > 10: 1 (0.38 %)
+Hallazgos del perfil: 77

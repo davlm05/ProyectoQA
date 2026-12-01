@@ -1,0 +1,48 @@
+== Equivalencia funcional entre motores (RNF-05, metrica M-05) ==
+Operaciones ejecutadas en ambos motores: 20
+Equivalentes por codigo de estado: 16 (80 %) -> Rechazo
+Equivalentes por estado y contrato: 6 (30 %) -> Rechazo
+
+ID     | mongo | pg   | equiv. | diferencia
+OP-01 |   200 |  200 |     NO | solo en mongo: _id, menus, updated_at | solo en postgres: created_by, id
+OP-02 |   200 |  200 |     NO | solo en mongo: _id, products, restaurant_name | solo en postgres: id | tipos distintos: restaurant_id: string vs number
+OP-03 |   200 |  200 |     NO | solo en mongo: created_at, product_id, restaurant_name | solo en postgres: id | tipos distintos: menu_id: string vs number; price: number vs string; restaurant_id: string vs number
+OP-04 |   201 |  201 |     NO | solo en mongo: _id | solo en postgres: id | tipos distintos: restaurant_id: string vs number; user_id: string vs number
+OP-05 |   200 |  200 |     NO | solo en mongo: _id | solo en postgres: guest, id | tipos distintos: restaurant_id: string vs number; user_id: string vs number
+OP-06 |   403 |  200 |     NO | estado 403 vs 200
+OP-07 |   403 |  403 |     si | 
+OP-08 |   403 |  200 |     NO | estado 403 vs 200
+OP-09 |   404 |  404 |     si | 
+OP-10 |   500 |  500 |     si | 
+OP-11 |   401 |  401 |     si | 
+OP-12 |   201 |  201 |     NO | solo en mongo: _id, items | solo en postgres: id | tipos distintos: restaurant_id: string vs number; total: number vs string; user_id: string vs number
+OP-13 |   200 |  200 |     NO | solo en mongo: _id | solo en postgres: id | tipos distintos: restaurant_id: string vs number; total: number vs string; user_id: string vs number
+OP-14 |   400 |  400 |     si | 
+OP-15 |   500 |  201 |     NO | estado 500 vs 201
+OP-16 |   500 |  500 |     si | 
+OP-17 |   500 |  201 |     NO | estado 500 vs 201
+OP-18 |   200 |  200 |     NO | solo en mongo: _id, items | solo en postgres: id | tipos distintos: restaurant_id: string vs number; total: number vs string; user_id: string vs number
+OP-19 |   200 |  200 |     NO | solo en mongo: _id | solo en postgres: id | tipos distintos: restaurant_id: string vs number; total: number vs string; user_id: string vs number
+OP-20 |   200 |  200 |     NO | solo en mongo: _id | solo en postgres: guest, id | tipos distintos: restaurant_id: string vs number; user_id: string vs number
+
+Detalle de las operaciones:
+  OP-01: GET /api/restaurants
+  OP-02: GET /api/menus
+  OP-03: GET /api/products
+  OP-04: POST /api/reservations (usuario)
+  OP-05: GET /api/reservations/:id
+  OP-06: PUT /api/reservations/:id (propietario)
+  OP-07: PUT /api/reservations/:id (otra persona)
+  OP-08: DELETE /api/reservations/:id (propietario)
+  OP-09: PUT /api/reservations/:id inexistente
+  OP-10: DELETE /api/reservations/:id con formato invalido
+  OP-11: PUT /api/reservations/:id sin token
+  OP-12: POST /api/orders (cuerpo completo)
+  OP-13: GET /api/orders/:id
+  OP-14: POST /api/orders con items vacio
+  OP-15: POST /api/orders sin menuId en el item
+  OP-16: POST /api/orders con producto inexistente
+  OP-17: POST /api/orders con producto de otro restaurante
+  OP-18: PUT /api/orders/:id (admin cambia estado)
+  OP-19: GET /api/orders
+  OP-20: GET /api/reservations

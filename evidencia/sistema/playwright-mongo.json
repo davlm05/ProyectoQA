@@ -1,0 +1,362 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\pruebas\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--list"
+    ],
+    "configFile": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\pruebas\\playwright.config.js",
+    "rootDir": "C:/Users/lopez/OneDrive/Documentos/TEC/8_Semestre/QA/Proyecto/pruebas/sistema",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lopez/OneDrive/Documentos/TEC/8_Semestre/QA/Proyecto/evidencia/sistema/trazas-mongo",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/lopez/OneDrive/Documentos/TEC/8_Semestre/QA/Proyecto/pruebas/sistema",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.js"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\evidencia\\sistema\\trazas-mongo",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "name": "chromium",
+        "testDir": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\pruebas\\sistema",
+        "snapshotDir": "C:\\Users\\lopez\\OneDrive\\Documentos\\TEC\\8_Semestre\\QA\\Proyecto\\pruebas\\sistema",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.js",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off",
+          "ignoreHTTPSErrors": true,
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../evidencia/sistema/playwright-mongo.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "../evidencia/sistema/reporte-mongo",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "CP-AF-RF03-06.e2e.spec.js",
+      "file": "CP-AF-RF03-06.e2e.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RF-03 y RF-05 | Flujo punta a punta del catalogo",
+          "file": "CP-AF-RF03-06.e2e.spec.js",
+          "line": 24,
+          "column": 6,
+          "specs": [
+            {
+              "title": "CP-AF-RF03-06 (camino feliz): un admin crea, lee y elimina un restaurante",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-6ee436b9a21178d2c4d0",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "CP-AF-RF03-07 (negativo): un usuario con rol user no puede mutar el catalogo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-51824a1815f898e95af5",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 62,
+              "column": 3
+            },
+            {
+              "title": "CP-AF-RF03-08 (negativo): sin token, la superficie del catalogo responde 401",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-d68bc156c7bbca3440f2",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 95,
+              "column": 3
+            },
+            {
+              "title": "CP-AF-RF05-06 (camino feliz): un admin crea un producto y aparece en el listado",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-e02fad64324aae5dc37b",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 109,
+              "column": 3
+            },
+            {
+              "title": "CP-AF-RF05-07 (negativo): un identificador invalido responde 400 o 404, nunca 500",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-74c2e8a909bb94e55d0e",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "la pantalla /api/docs carga y expone la operacion de restaurantes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b7fe23ff47942dc71e20-786755e28c539ea6c854",
+              "file": "CP-AF-RF03-06.e2e.spec.js",
+              "line": 167,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "CP-AF-RF07-RF08.e2e.spec.js",
+      "file": "CP-AF-RF07-RF08.e2e.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RF-07 y RF-08 | Flujos de punta a punta",
+          "file": "CP-AF-RF07-RF08.e2e.spec.js",
+          "line": 51,
+          "column": 6,
+          "specs": [
+            {
+              "title": "CP-AF-RF07-01 (camino feliz): reservar, consultar, modificar y cancelar como propietario",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-2e5bd0f2a2f335f03edf",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 53,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF07-17 (negativo): sin token, modificar o cancelar una reservacion responde 401",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-0e953d624cd311554fe4",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 76,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF08-14 (camino feliz): crear un pedido, consultarlo y cambiar su estado",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-94be599bbdd6726f871d",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 90,
+              "column": 5
+            },
+            {
+              "title": "CP-AF-RF08-15 (negativo): un pedido sin items se rechaza con 400 y sin token con 401",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-8de8355682d893839d71",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 118,
+              "column": 5
+            },
+            {
+              "title": "CP-FLX-RNF05-16 (frontera): el sistema debe exigir el cuerpo del pedido que documenta Swagger",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f1182f03b15cdc8cd9b1-5a49745136f075cbd4ac",
+              "file": "CP-AF-RF07-RF08.e2e.spec.js",
+              "line": 131,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-01T00:46:21.432Z",
+    "duration": 98.399,
+    "expected": 0,
+    "skipped": 11,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

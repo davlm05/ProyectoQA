@@ -1,0 +1,19 @@
+--- fase: antes (2026-11-29T23:33:12.236Z)
+  DB_TYPE declarado para la fase: mongo
+  GET /api/products -> status 200, 205 elementos
+  primer producto: id="6b0b55d166ee66031595a864" campos=[created_at,description,is_available,menu_id,menu_name,name,price,product_id,restaurant_id,restaurant_name]
+  POST /api/orders con ese id -> status 500 {"error":"Internal server error"}
+--- fase: despues (2026-11-29T23:33:27.565Z)
+  DB_TYPE declarado para la fase: postgres
+  GET /api/products -> status 200, 205 elementos
+  primer producto: id="6b0b55d166ee66031595a864" campos=[created_at,description,is_available,menu_id,menu_name,name,price,product_id,restaurant_id,restaurant_name]
+  POST /api/orders con ese id -> status 500 {"error":"Internal server error"}
+  log del contenedor del API tras la fase «despues»:
+    error: invalid input syntax for type integer: "6b0b55d166ee66031595a864"
+    (code 22P02, pg_strtoint32): el identificador servido desde la cache es un ObjectId
+    de MongoDB y PostgreSQL espera un entero.
+
+Conclusion: la clave de cache es cache:GET:/products, sin el motor activo, de modo que el
+cambio de DB_TYPE no invalida nada y las lecturas siguen sirviendo los datos del motor
+anterior durante el TTL de 300 s. Complementa el hallazgo D-EF-19 de David Lopez (la clave
+tampoco considera la identidad de quien consulta).

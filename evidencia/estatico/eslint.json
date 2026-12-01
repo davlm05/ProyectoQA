@@ -1,0 +1,716 @@
+{
+ "fecha": "2026-12-01T00:37:14.735Z",
+ "umbralComplejidad": 10,
+ "modulos": {
+  "api": {
+   "funciones": 237,
+   "funcionesSobreUmbral": 1,
+   "porcentajeSobreUmbral": 0.42,
+   "complejidadTotal": 445,
+   "complejidadPromedio": 1.88,
+   "complejidadMaxima": 11,
+   "peores": [
+    {
+     "archivo": "api/src/middlewares/requireRole.js",
+     "linea": 12,
+     "nombre": "Arrow function",
+     "complejidad": 11
+    },
+    {
+     "archivo": "api/src/dao/mongo/OrderMongoDAO.js",
+     "linea": 52,
+     "nombre": "Async method 'create'",
+     "complejidad": 8
+    },
+    {
+     "archivo": "api/src/controllers/authController.js",
+     "linea": 41,
+     "nombre": "Async function 'register'",
+     "complejidad": 7
+    },
+    {
+     "archivo": "api/src/controllers/usersController.js",
+     "linea": 54,
+     "nombre": "Async function 'updateUser'",
+     "complejidad": 7
+    },
+    {
+     "archivo": "api/src/dao/postgres/OrderPostgresDAO.js",
+     "linea": 73,
+     "nombre": "Async method 'create'",
+     "complejidad": 7
+    },
+    {
+     "archivo": "api/src/dao/postgres/ProductPostgresDAO.js",
+     "linea": 69,
+     "nombre": "Async method 'update'",
+     "complejidad": 7
+    },
+    {
+     "archivo": "api/src/services/keycloakService.js",
+     "linea": 18,
+     "nombre": "Arrow function",
+     "complejidad": 7
+    },
+    {
+     "archivo": "api/src/dao/mongo/MenuMongoDAO.js",
+     "linea": 114,
+     "nombre": "Async method 'update'",
+     "complejidad": 6
+    },
+    {
+     "archivo": "api/src/dao/mongo/ProductMongoDAO.js",
+     "linea": 25,
+     "nombre": "Async method 'getAll'",
+     "complejidad": 6
+    },
+    {
+     "archivo": "api/src/dao/mongo/ProductMongoDAO.js",
+     "linea": 113,
+     "nombre": "Async method 'update'",
+     "complejidad": 6
+    }
+   ],
+   "hallazgos": 70,
+   "hallazgosPorRegla": {
+    "sonarjs/x-powered-by": 1,
+    "sonarjs/cors": 1,
+    "no-unused-vars": 41,
+    "no-case-declarations": 12,
+    "sonarjs/no-unused-vars": 7,
+    "sonarjs/no-dead-store": 5,
+    "max-lines-per-function": 1,
+    "complexity": 1,
+    "sonarjs/no-nested-conditional": 1
+   },
+   "detalle": [
+    {
+     "archivo": "api/src/app.js",
+     "linea": 26,
+     "regla": "sonarjs/x-powered-by",
+     "severidad": "error",
+     "mensaje": "This framework implicitly discloses version information by default. Make sure it is safe here."
+    },
+    {
+     "archivo": "api/src/app.js",
+     "linea": 32,
+     "regla": "sonarjs/cors",
+     "severidad": "error",
+     "mensaje": "Make sure that enabling CORS is safe here."
+    },
+    {
+     "archivo": "api/src/app.js",
+     "linea": 111,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'next' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 19,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 23,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 39,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 43,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 59,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 63,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 80,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 84,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 100,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 104,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 120,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/DAOFactory.js",
+     "linea": 124,
+     "regla": "no-case-declarations",
+     "severidad": "error",
+     "mensaje": "Unexpected lexical declaration in case block."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IMenuDAO.js",
+     "linea": 11,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IMenuDAO.js",
+     "linea": 15,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'restaurantId' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IMenuDAO.js",
+     "linea": 19,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IMenuDAO.js",
+     "linea": 23,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IMenuDAO.js",
+     "linea": 23,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IMenuDAO.js",
+     "linea": 27,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IOrderDAO.js",
+     "linea": 11,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IOrderDAO.js",
+     "linea": 15,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IOrderDAO.js",
+     "linea": 19,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IOrderDAO.js",
+     "linea": 19,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IOrderDAO.js",
+     "linea": 23,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IProductDAO.js",
+     "linea": 11,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IProductDAO.js",
+     "linea": 15,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IProductDAO.js",
+     "linea": 19,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IProductDAO.js",
+     "linea": 19,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IProductDAO.js",
+     "linea": 23,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IReservationDAO.js",
+     "linea": 11,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IReservationDAO.js",
+     "linea": 15,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IReservationDAO.js",
+     "linea": 19,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IReservationDAO.js",
+     "linea": 19,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IReservationDAO.js",
+     "linea": 23,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IRestaurantDAO.js",
+     "linea": 11,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IRestaurantDAO.js",
+     "linea": 15,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IRestaurantDAO.js",
+     "linea": 19,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IRestaurantDAO.js",
+     "linea": 19,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'data' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IRestaurantDAO.js",
+     "linea": 23,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IUserDAO.js",
+     "linea": 12,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IUserDAO.js",
+     "linea": 16,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'keycloakId' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IUserDAO.js",
+     "linea": 20,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'email' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IUserDAO.js",
+     "linea": 24,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'userData' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IUserDAO.js",
+     "linea": 28,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IUserDAO.js",
+     "linea": 28,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'userData' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/interfaces/IUserDAO.js",
+     "linea": 32,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'id' is defined but never used."
+    },
+    {
+     "archivo": "api/src/dao/mongo/ReservationMongoDAO.js",
+     "linea": 27,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'db' is assigned a value but never used."
+    },
+    {
+     "archivo": "api/src/dao/mongo/ReservationMongoDAO.js",
+     "linea": 27,
+     "regla": "sonarjs/no-unused-vars",
+     "severidad": "error",
+     "mensaje": "Remove the declaration of the unused 'db' variable."
+    },
+    {
+     "archivo": "api/src/dao/mongo/ReservationMongoDAO.js",
+     "linea": 27,
+     "regla": "sonarjs/no-dead-store",
+     "severidad": "error",
+     "mensaje": "The value assigned to \"db\" is never read. Use it or remove this assignment."
+    },
+    {
+     "archivo": "api/src/database/initPostgres.js",
+     "linea": 13,
+     "regla": "max-lines-per-function",
+     "severidad": "advertencia",
+     "mensaje": "Async function 'initPostgres' has too many lines (88). Maximum allowed is 60."
+    },
+    {
+     "archivo": "api/src/middlewares/requireRole.js",
+     "linea": 12,
+     "regla": "complexity",
+     "severidad": "advertencia",
+     "mensaje": "Arrow function has a complexity of 11. Maximum allowed is 10."
+    },
+    {
+     "archivo": "api/src/routes/menusRoutes.js",
+     "linea": 6,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'invalidateCache' is assigned a value but never used."
+    },
+    {
+     "archivo": "api/src/routes/menusRoutes.js",
+     "linea": 6,
+     "regla": "sonarjs/no-unused-vars",
+     "severidad": "error",
+     "mensaje": "Remove the declaration of the unused 'invalidateCache' variable."
+    },
+    {
+     "archivo": "api/src/routes/productsRoutes.js",
+     "linea": 6,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'invalidateCache' is assigned a value but never used."
+    },
+    {
+     "archivo": "api/src/routes/productsRoutes.js",
+     "linea": 6,
+     "regla": "sonarjs/no-unused-vars",
+     "severidad": "error",
+     "mensaje": "Remove the declaration of the unused 'invalidateCache' variable."
+    },
+    {
+     "archivo": "api/src/services/keycloakService.js",
+     "linea": 20,
+     "regla": "sonarjs/no-nested-conditional",
+     "severidad": "error",
+     "mensaje": "Extract this nested ternary operation into an independent statement."
+    },
+    {
+     "archivo": "api/src/services/menuService.js",
+     "linea": 55,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'menu' is assigned a value but never used."
+    },
+    {
+     "archivo": "api/src/services/menuService.js",
+     "linea": 55,
+     "regla": "sonarjs/no-unused-vars",
+     "severidad": "error",
+     "mensaje": "Remove the declaration of the unused 'menu' variable."
+    },
+    {
+     "archivo": "api/src/services/menuService.js",
+     "linea": 55,
+     "regla": "sonarjs/no-dead-store",
+     "severidad": "error",
+     "mensaje": "The value assigned to \"menu\" is never read. Use it or remove this assignment."
+    },
+    {
+     "archivo": "api/src/services/productService.js",
+     "linea": 45,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'product' is assigned a value but never used."
+    },
+    {
+     "archivo": "api/src/services/productService.js",
+     "linea": 45,
+     "regla": "sonarjs/no-unused-vars",
+     "severidad": "error",
+     "mensaje": "Remove the declaration of the unused 'product' variable."
+    },
+    {
+     "archivo": "api/src/services/productService.js",
+     "linea": 45,
+     "regla": "sonarjs/no-dead-store",
+     "severidad": "error",
+     "mensaje": "The value assigned to \"product\" is never read. Use it or remove this assignment."
+    },
+    {
+     "archivo": "api/src/services/restaurantService.js",
+     "linea": 49,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'restaurant' is assigned a value but never used."
+    },
+    {
+     "archivo": "api/src/services/restaurantService.js",
+     "linea": 49,
+     "regla": "sonarjs/no-unused-vars",
+     "severidad": "error",
+     "mensaje": "Remove the declaration of the unused 'restaurant' variable."
+    },
+    {
+     "archivo": "api/src/services/restaurantService.js",
+     "linea": 49,
+     "regla": "sonarjs/no-dead-store",
+     "severidad": "error",
+     "mensaje": "The value assigned to \"restaurant\" is never read. Use it or remove this assignment."
+    },
+    {
+     "archivo": "api/src/services/userService.js",
+     "linea": 74,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'user' is assigned a value but never used."
+    },
+    {
+     "archivo": "api/src/services/userService.js",
+     "linea": 74,
+     "regla": "sonarjs/no-unused-vars",
+     "severidad": "error",
+     "mensaje": "Remove the declaration of the unused 'user' variable."
+    },
+    {
+     "archivo": "api/src/services/userService.js",
+     "linea": 74,
+     "regla": "sonarjs/no-dead-store",
+     "severidad": "error",
+     "mensaje": "The value assigned to \"user\" is never read. Use it or remove this assignment."
+    }
+   ]
+  },
+  "search": {
+   "funciones": 27,
+   "funcionesSobreUmbral": 0,
+   "porcentajeSobreUmbral": 0,
+   "complejidadTotal": 53,
+   "complejidadPromedio": 1.96,
+   "complejidadMaxima": 8,
+   "peores": [
+    {
+     "archivo": "search/src/productDataSource.js",
+     "linea": 33,
+     "nombre": "Async method 'getFromMongo'",
+     "complejidad": 8
+    },
+    {
+     "archivo": "search/src/middlewares/cache.js",
+     "linea": 14,
+     "nombre": "Async arrow function",
+     "complejidad": 4
+    },
+    {
+     "archivo": "search/src/productDataSource.js",
+     "linea": 13,
+     "nombre": "Async method 'getProducts'",
+     "complejidad": 4
+    },
+    {
+     "archivo": "search/src/middlewares/cache.js",
+     "linea": 53,
+     "nombre": "Async function 'invalidateCache'",
+     "complejidad": 3
+    },
+    {
+     "archivo": "search/src/searchController.js",
+     "linea": 15,
+     "nombre": "Async function 'searchByText'",
+     "complejidad": 3
+    },
+    {
+     "archivo": "search/src/searchController.js",
+     "linea": 69,
+     "nombre": "Async function 'reindex'",
+     "complejidad": 3
+    },
+    {
+     "archivo": "search/src/config/elastic.js",
+     "linea": 18,
+     "nombre": "Async function 'ensureIndex'",
+     "complejidad": 2
+    },
+    {
+     "archivo": "search/src/config/redis.js",
+     "linea": 19,
+     "nombre": "Async function 'connectRedis'",
+     "complejidad": 2
+    },
+    {
+     "archivo": "search/src/index.js",
+     "linea": 74,
+     "nombre": "Async function 'start'",
+     "complejidad": 2
+    },
+    {
+     "archivo": "search/src/middlewares/cache.js",
+     "linea": 13,
+     "nombre": "Function 'cache'",
+     "complejidad": 2
+    }
+   ],
+   "hallazgos": 7,
+   "hallazgosPorRegla": {
+    "sonarjs/no-clear-text-protocols": 1,
+    "sonarjs/x-powered-by": 1,
+    "sonarjs/cors": 1,
+    "no-unused-vars": 2,
+    "max-depth": 1,
+    "sonarjs/no-unused-vars": 1
+   },
+   "detalle": [
+    {
+     "archivo": "search/src/config/elastic.js",
+     "linea": 9,
+     "regla": "sonarjs/no-clear-text-protocols",
+     "severidad": "error",
+     "mensaje": "Using http protocol is insecure. Use https instead."
+    },
+    {
+     "archivo": "search/src/index.js",
+     "linea": 14,
+     "regla": "sonarjs/x-powered-by",
+     "severidad": "error",
+     "mensaje": "This framework implicitly discloses version information by default. Make sure it is safe here."
+    },
+    {
+     "archivo": "search/src/index.js",
+     "linea": 17,
+     "regla": "sonarjs/cors",
+     "severidad": "error",
+     "mensaje": "Make sure that enabling CORS is safe here."
+    },
+    {
+     "archivo": "search/src/index.js",
+     "linea": 65,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'next' is defined but never used."
+    },
+    {
+     "archivo": "search/src/productDataSource.js",
+     "linea": 58,
+     "regla": "max-depth",
+     "severidad": "advertencia",
+     "mensaje": "Blocks are nested too deeply (5). Maximum allowed is 4."
+    },
+    {
+     "archivo": "search/src/searchRoutes.js",
+     "linea": 4,
+     "regla": "no-unused-vars",
+     "severidad": "advertencia",
+     "mensaje": "'invalidateCache' is assigned a value but never used."
+    },
+    {
+     "archivo": "search/src/searchRoutes.js",
+     "linea": 4,
+     "regla": "sonarjs/no-unused-vars",
+     "severidad": "error",
+     "mensaje": "Remove the declaration of the unused 'invalidateCache' variable."
+    }
+   ]
+  }
+ },
+ "total": {
+  "funciones": 264,
+  "funcionesSobreUmbral": 1,
+  "porcentajeSobreUmbral": 0.38,
+  "hallazgos": 77
+ }
+}

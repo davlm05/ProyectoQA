@@ -1,0 +1,22 @@
+{
+  "min-lines": 5,
+  "min-tokens": 50,
+  "threshold": 5,
+  "reporters": [
+    "json",
+    "console"
+  ],
+  "output": "../evidencia/estatico/duplicacion-jscpd",
+  "absolute": true,
+  "gitignore": false,
+  "format": [
+    "javascript"
+  ],
+  "ignore": [
+    "**/node_modules/**",
+    "**/coverage/**"
+  ],
+  "path": [
+    "../proyecto/microservices"
+  ]
+}

@@ -1,0 +1,12 @@
+== RNF-06 | Colecciones particionadas en el clúster de MongoDB ==
+Fecha: 2026-11-29T23:27:58.220Z
+
+Colecciones con sharding activo:
+  restaurant.reservations
+  restaurant.orders
+  restaurant.restaurants
+  restaurant.users
+
+Observacion: PY01 §2 exige particionar los datos de productos y reservas. Los productos
+no tienen coleccion propia (estan embebidos en los menus, que a su vez estan embebidos en
+los restaurantes), de modo que no existe coleccion de productos que particionar.
